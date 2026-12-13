@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the software and the paper."
+title: "Analysis code for: Ambient-PM2·5-attributable deaths avoided by China's PM2·5 decline, 2013–2023: a counterfactual estimate from GBD 2023 with a global benchmark"
+type: software
+authors:
+  - family-names: Zuo
+    given-names: Peijia
+  - family-names: Tang
+    given-names: Bozun
+  - family-names: Wang
+    given-names: Hongjie
+  - family-names: Zhou
+    given-names: Runcheng
+  - family-names: Chen
+    given-names: Jinfeng
+  - family-names: Ye
+    given-names: Xinrui
+  - family-names: Zhang
+    given-names: Jinfeng
+  - family-names: Li
+    given-names: Yuerui
+  - family-names: Chen
+    given-names: Jianhai
+    affiliation: Guangdong Medical University
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/Bozun-Tang/gbd2023-pm25-counterfactual-avoided-deaths-china-code-v1.0"
+license: “MIT License”
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25146009" 

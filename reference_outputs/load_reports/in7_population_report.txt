@@ -1,0 +1,68 @@
+rows: 819 (duplicates removed: 0; raw: 819)
+NA values: 0 | non-finite: 0 | negative: 0
+UI present: TRUE | rows missing lower/upper: 0 | value outside [lower, upper]: 0
+unused columns: none
+measures: Population
+metrics: Number
+risks (REI): none
+causes:
+   cause_id  cause
+      <int> <char>
+1:       NA   <NA>
+
+ages (21):
+    age_id         age
+     <int>      <char>
+ 1:      6   5-9 years
+ 2:      7 10-14 years
+ 3:      8 15-19 years
+ 4:      9 20-24 years
+ 5:     10 25-29 years
+ 6:     11 30-34 years
+ 7:     12 35-39 years
+ 8:     13 40-44 years
+ 9:     14 45-49 years
+10:     15 50-54 years
+11:     16 55-59 years
+12:     17 60-64 years
+13:     18 65-69 years
+14:     19 70-74 years
+15:     20 75-79 years
+16:     21   80+ years
+17:     22    All ages
+18:     30 80-84 years
+19:     31 85-89 years
+20:     32 90-94 years
+21:     34   2-4 years
+    age_id         age
+     <int>      <char>
+
+sexes:
+   sex_id    sex
+    <int> <char>
+1:      1   Male
+2:      2 Female
+3:      3   Both
+
+years: 2011-2023 (13 distinct)
+locations (1): India
+  matched to mainland crosswalk: 0
+  not in crosswalk (expected only China, Taiwan, Hong Kong, Macao): India
+  mainland provinces missing: 北京市, 天津市, 河北省, 山西省, 内蒙古自治区, 辽宁省, 吉林省, 黑龙江省, 上海市, 江苏省, 浙江省, 安徽省, 福建省, 江西省, 山东省, 河南省, 湖北省, 湖南省, 广东省, 广西壮族自治区, 海南省, 重庆市, 四川省, 贵州省, 云南省, 西藏自治区, 陕西省, 甘肃省, 青海省, 宁夏回族自治区, 新疆维吾尔自治区, 台湾省, 香港特别行政区, 澳门特别行政区
+check Both = Male + Female (Number metric): compared 273 cells, mismatches 0, max |rel diff| 2.2e-16
+check All Ages (22) = sum of 2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21: compared 0 cells, mismatches 0, max |rel diff| NA
+spec: years missing: none | sexes missing: none | age labels 21 (min 15) | locations 1 (min 1)
+spec: causes missing: none | measures: none | metrics: none | risks: none
+spec: full grid of observed levels = 819 cells; missing: 0
+  missing by measure: 
+  missing by metric: 
+  missing by location: 
+  missing by year: 
+  missing by sex: 
+  missing by age: 
+  missing by cause: 
+  missing by rei: 
+source files:
+   IHME-GBD_2023_DATA-4a965cee-1.zip :: IHME-GBD_2023_DATA-4a965cee-1.csv  819 rows  columns: population_group_id|population_group_name|measure_id|measure_name|location_id|location_name|sex_id|sex_name|age_id|age_name|metric_id|metric_name|year|val|upper|lower
+raw columns seen: population_group_id|population_group_name|measure_id|measure_name|location_id|location_name|sex_id|sex_name|age_id|age_name|metric_id|metric_name|year|val|upper|lower
+VERDICT: PASS

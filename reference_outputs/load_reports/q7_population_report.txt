@@ -1,0 +1,56 @@
+rows: 13,974 (duplicates removed: 0; raw: 13,974)
+NA values: 0 | non-finite: 0 | negative: 0
+UI present: TRUE | rows missing lower/upper: 0 | value outside [lower, upper]: 0
+unused columns: none
+measures: Population
+metrics: Number
+risks (REI): none
+causes:
+   cause_id  cause
+      <int> <char>
+1:       NA   <NA>
+
+ages (137):
+     age_id          age
+      <int>       <char>
+  1:      1     <5 years
+  2:      2     0-6 days
+  3:      3    7-27 days
+  4:      4  28-364 days
+  5:      5    1-4 years
+ ---                    
+133:    200          200
+134:    235    95+ years
+135:    238 12-23 months
+136:    388   1-5 months
+137:    389  6-11 months
+
+sexes:
+   sex_id    sex
+    <int> <char>
+1:      1   Male
+2:      2 Female
+3:      3   Both
+
+years: 1990-2023 (34 distinct)
+locations (1): China
+  matched to mainland crosswalk: 0
+  not in crosswalk (expected only China, Taiwan, Hong Kong, Macao): China
+  mainland provinces missing: 北京市, 天津市, 河北省, 山西省, 内蒙古自治区, 辽宁省, 吉林省, 黑龙江省, 上海市, 江苏省, 浙江省, 安徽省, 福建省, 江西省, 山东省, 河南省, 湖北省, 湖南省, 广东省, 广西壮族自治区, 海南省, 重庆市, 四川省, 贵州省, 云南省, 西藏自治区, 陕西省, 甘肃省, 青海省, 宁夏回族自治区, 新疆维吾尔自治区, 台湾省, 香港特别行政区, 澳门特别行政区
+check Both = Male + Female (Number metric): compared 4,658 cells, mismatches 0, max |rel diff| 3.9e-15
+check All Ages (22) = sum of 2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21: compared 102 cells, mismatches 0, max |rel diff| 3.6e-16
+spec: years missing: none | sexes missing: none | age labels 137 (min 50) | locations 1 (min 1)
+spec: causes missing: none | measures: none | metrics: none | risks: none
+spec: full grid of observed levels = 13,974 cells; missing: 0
+  missing by measure: 
+  missing by metric: 
+  missing by location: 
+  missing by year: 
+  missing by sex: 
+  missing by age: 
+  missing by cause: 
+  missing by rei: 
+source files:
+   IHME-GBD_2023_DATA-e29add61-1.zip :: IHME-GBD_2023_DATA-e29add61-1.csv  13,974 rows  columns: population_group_id|population_group_name|measure_id|measure_name|location_id|location_name|sex_id|sex_name|age_id|age_name|metric_id|metric_name|year|val|upper|lower
+raw columns seen: population_group_id|population_group_name|measure_id|measure_name|location_id|location_name|sex_id|sex_name|age_id|age_name|metric_id|metric_name|year|val|upper|lower
+VERDICT: PASS

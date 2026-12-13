@@ -1,0 +1,819 @@
+location_id,location_name,level,parent_id
+1,Global,0,1
+31,"Central Europe, Eastern Europe, and Central Asia",1,1
+32,Central Asia,2,31
+33,Armenia,3,32
+34,Azerbaijan,3,32
+35,Georgia,3,32
+36,Kazakhstan,3,32
+37,Kyrgyzstan,3,32
+38,Mongolia,3,32
+39,Tajikistan,3,32
+40,Turkmenistan,3,32
+41,Uzbekistan,3,32
+42,Central Europe,2,31
+43,Albania,3,42
+44,Bosnia and Herzegovina,3,42
+45,Bulgaria,3,42
+46,Croatia,3,42
+47,Czechia,3,42
+48,Hungary,3,42
+50,Montenegro,3,42
+49,North Macedonia,3,42
+51,Poland,3,42
+52,Romania,3,42
+53,Serbia,3,42
+54,Slovakia,3,42
+55,Slovenia,3,42
+56,Eastern Europe,2,31
+57,Belarus,3,56
+58,Estonia,3,56
+59,Latvia,3,56
+60,Lithuania,3,56
+61,Republic of Moldova,3,56
+62,Russian Federation,3,56
+63,Ukraine,3,56
+64,High-income,1,1
+70,Australasia,2,64
+71,Australia,3,70
+72,New Zealand,3,70
+65,High-income Asia Pacific,2,64
+66,Brunei Darussalam,3,65
+67,Japan,3,65
+35446,Aichi,4,67
+35428,Akita,4,67
+35425,Aomori,4,67
+35435,Chiba,4,67
+35461,Ehime,4,67
+35441,Fukui,4,67
+35463,Fukuoka,4,67
+35430,Fukushima,4,67
+35444,Gifu,4,67
+35433,Gunma,4,67
+35457,Hiroshima,4,67
+35424,Hokkaidō,4,67
+35451,Hyōgo,4,67
+35431,Ibaraki,4,67
+35440,Ishikawa,4,67
+35426,Iwate,4,67
+35460,Kagawa,4,67
+35469,Kagoshima,4,67
+35437,Kanagawa,4,67
+35462,Kōchi,4,67
+35466,Kumamoto,4,67
+35449,Kyōto,4,67
+35447,Mie,4,67
+35427,Miyagi,4,67
+35468,Miyazaki,4,67
+35443,Nagano,4,67
+35465,Nagasaki,4,67
+35452,Nara,4,67
+35438,Niigata,4,67
+35467,Ōita,4,67
+35456,Okayama,4,67
+35470,Okinawa,4,67
+35450,Ōsaka,4,67
+35464,Saga,4,67
+35434,Saitama,4,67
+35448,Shiga,4,67
+35455,Shimane,4,67
+35445,Shizuoka,4,67
+35432,Tochigi,4,67
+35459,Tokushima,4,67
+35436,Tōkyō,4,67
+35454,Tottori,4,67
+35439,Toyama,4,67
+35453,Wakayama,4,67
+35429,Yamagata,4,67
+35458,Yamaguchi,4,67
+35442,Yamanashi,4,67
+68,Republic of Korea,3,65
+69,Singapore,3,65
+100,High-income North America,2,64
+101,Canada,3,100
+349,Greenland,3,100
+102,United States of America,3,100
+523,Alabama,4,102
+524,Alaska,4,102
+525,Arizona,4,102
+526,Arkansas,4,102
+527,California,4,102
+528,Colorado,4,102
+529,Connecticut,4,102
+530,Delaware,4,102
+531,District of Columbia,4,102
+532,Florida,4,102
+533,Georgia,4,102
+534,Hawaii,4,102
+535,Idaho,4,102
+536,Illinois,4,102
+537,Indiana,4,102
+538,Iowa,4,102
+539,Kansas,4,102
+540,Kentucky,4,102
+541,Louisiana,4,102
+542,Maine,4,102
+543,Maryland,4,102
+544,Massachusetts,4,102
+545,Michigan,4,102
+546,Minnesota,4,102
+547,Mississippi,4,102
+548,Missouri,4,102
+549,Montana,4,102
+550,Nebraska,4,102
+551,Nevada,4,102
+552,New Hampshire,4,102
+553,New Jersey,4,102
+554,New Mexico,4,102
+555,New York,4,102
+556,North Carolina,4,102
+557,North Dakota,4,102
+558,Ohio,4,102
+559,Oklahoma,4,102
+560,Oregon,4,102
+561,Pennsylvania,4,102
+562,Rhode Island,4,102
+563,South Carolina,4,102
+564,South Dakota,4,102
+565,Tennessee,4,102
+566,Texas,4,102
+567,Utah,4,102
+568,Vermont,4,102
+569,Virginia,4,102
+570,Washington,4,102
+571,West Virginia,4,102
+572,Wisconsin,4,102
+573,Wyoming,4,102
+96,Southern Latin America,2,64
+97,Argentina,3,96
+98,Chile,3,96
+99,Uruguay,3,96
+73,Western Europe,2,64
+74,Andorra,3,73
+75,Austria,3,73
+76,Belgium,3,73
+77,Cyprus,3,73
+78,Denmark,3,73
+79,Finland,3,73
+80,France,3,73
+81,Germany,3,73
+82,Greece,3,73
+83,Iceland,3,73
+84,Ireland,3,73
+85,Israel,3,73
+86,Italy,3,73
+95064,Italy North-West,4,86
+35496,Liguria,5,95064
+35497,Lombardia,5,95064
+35494,Piemonte,5,95064
+35495,Valle d'Aosta,5,95064
+95065,Italy North-East,4,86
+35502,Emilia-Romagna,5,95065
+35501,Friuli-Venezia Giulia,5,95065
+35498,Provincia autonoma di Bolzano,5,95065
+35499,Provincia autonoma di Trento,5,95065
+35500,Veneto,5,95065
+95066,Italy Center,4,86
+35506,Lazio,5,95066
+35505,Marche,5,95066
+35503,Toscana,5,95066
+35504,Umbria,5,95066
+95067,Italy South,4,86
+35507,Abruzzo,5,95067
+35511,Basilicata,5,95067
+35512,Calabria,5,95067
+35509,Campania,5,95067
+35508,Molise,5,95067
+35510,Puglia,5,95067
+95068,Italy Islands,4,86
+35514,Sardegna,5,95068
+35513,Sicilia,5,95068
+87,Luxembourg,3,73
+88,Malta,3,73
+367,Monaco,3,73
+89,Netherlands,3,73
+90,Norway,3,73
+60133,Agder,4,90
+60135,Innlandet,4,90
+4923,Møre og Romsdal,4,90
+4926,Nordland,4,90
+4910,Oslo,4,90
+4920,Rogaland,4,90
+60137,Troms og Finnmark,4,90
+53432,Trøndelag,4,90
+60134,Vestfold og Telemark,4,90
+60132,Vestland,4,90
+60136,Viken,4,90
+91,Portugal,3,73
+396,San Marino,3,73
+92,Spain,3,73
+93,Sweden,3,73
+4944,Stockholm,4,93
+4940,Sweden except Stockholm,4,93
+94,Switzerland,3,73
+95,United Kingdom,3,73
+4749,England,4,95
+4621,East Midlands,5,4749
+44697,Derby,6,4621
+44698,Derbyshire,6,4621
+44701,Leicester,6,4621
+44694,Leicestershire,6,4621
+44695,Lincolnshire,6,4621
+44693,Northamptonshire,6,4621
+44700,Nottingham,6,4621
+44699,Nottinghamshire,6,4621
+44696,Rutland,6,4621
+4623,East of England,5,4749
+44716,Bedford,6,4623
+44721,Cambridgeshire,6,4623
+44717,Central Bedfordshire,6,4623
+44720,Essex,6,4623
+44719,Hertfordshire,6,4623
+44726,Luton,6,4623
+44723,Norfolk,6,4623
+44725,Peterborough,6,4623
+44724,Southend-on-Sea,6,4623
+44718,Suffolk,6,4623
+44722,Thurrock,6,4623
+4624,Greater London,5,4749
+44754,Barking and Dagenham,6,4624
+44729,Barnet,6,4624
+44732,Bexley,6,4624
+44735,Brent,6,4624
+44731,Bromley,6,4624
+44748,Camden,6,4624
+44742,Croydon,6,4624
+44744,Ealing,6,4624
+44741,Enfield,6,4624
+44745,Greenwich,6,4624
+44756,Hackney,6,4624
+44743,Hammersmith and Fulham,6,4624
+44755,Haringey,6,4624
+44740,Harrow,6,4624
+44737,Havering,6,4624
+44736,Hillingdon,6,4624
+44751,Hounslow,6,4624
+44757,Islington,6,4624
+44728,Kensington and Chelsea,6,4624
+44738,Kingston upon Thames,6,4624
+44749,Lambeth,6,4624
+44750,Lewisham,6,4624
+44734,Merton,6,4624
+44753,Newham,6,4624
+44733,Redbridge,6,4624
+44727,Richmond upon Thames,6,4624
+44752,Southwark,6,4624
+44739,Sutton,6,4624
+44758,Tower Hamlets,6,4624
+44747,Waltham Forest,6,4624
+44746,Wandsworth,6,4624
+44730,Westminster,6,4624
+4618,North East England,5,4749
+44649,County Durham,6,4618
+44643,Darlington,6,4618
+44650,Gateshead,6,4618
+44654,Hartlepool,6,4618
+44651,Middlesbrough,6,4618
+44646,Newcastle upon Tyne,6,4618
+44647,North Tyneside,6,4618
+44644,Northumberland,6,4618
+44648,Redcar and Cleveland,6,4618
+44652,South Tyneside,6,4618
+44645,Stockton-on-Tees,6,4618
+44653,Sunderland,6,4618
+4619,North West England,5,4749
+44674,Blackburn with Darwen,6,4619
+44676,Blackpool,6,4619
+44662,Bolton,6,4619
+44664,Bury,6,4619
+44655,Cheshire East,6,4619
+44658,Cheshire West and Chester,6,4619
+44661,Cumbria,6,4619
+44670,Halton,6,4619
+44675,Knowsley,6,4619
+44660,Lancashire,6,4619
+44671,Liverpool,6,4619
+44677,Manchester,6,4619
+44667,Oldham,6,4619
+44668,Rochdale,6,4619
+44673,Salford,6,4619
+44659,Sefton,6,4619
+44665,St Helens,6,4619
+44656,Stockport,6,4619
+44672,Tameside,6,4619
+44657,Trafford,6,4619
+44666,Warrington,6,4619
+44669,Wigan,6,4619
+44663,Wirral,6,4619
+4625,South East England,5,4749
+44765,Bracknell Forest,6,4625
+44770,Brighton and Hove,6,4625
+44760,Buckinghamshire,6,4625
+44772,East Sussex,6,4625
+44764,Hampshire,6,4625
+44774,Isle of Wight,6,4625
+44769,Kent,6,4625
+44771,Medway,6,4625
+44775,Milton Keynes,6,4625
+44767,Oxfordshire,6,4625
+44773,Portsmouth,6,4625
+44768,Reading,6,4625
+44777,Slough,6,4625
+44776,Southampton,6,4625
+44761,Surrey,6,4625
+44763,West Berkshire,6,4625
+44766,West Sussex,6,4625
+44762,Windsor and Maidenhead,6,4625
+44759,Wokingham,6,4625
+4626,South West England,5,4749
+44784,Bath and North East Somerset,6,4626
+44790,Bournemouth,6,4626
+44789,"Bristol, City of",6,4626
+44791,Cornwall,6,4626
+44782,Devon,6,4626
+44779,Dorset,6,4626
+44785,Gloucestershire,6,4626
+44781,North Somerset,6,4626
+44792,Plymouth,6,4626
+44783,Poole,6,4626
+44786,Somerset,6,4626
+44778,South Gloucestershire,6,4626
+44787,Swindon,6,4626
+44788,Torbay,6,4626
+44780,Wiltshire,6,4626
+4622,West Midlands,5,4749
+44714,Birmingham,6,4622
+44709,Coventry,6,4622
+44708,Dudley,6,4622
+44703,"Herefordshire, County of",6,4622
+44715,Sandwell,6,4622
+44705,Shropshire,6,4622
+44704,Solihull,6,4622
+44707,Staffordshire,6,4622
+44711,Stoke-on-Trent,6,4622
+44710,Telford and Wrekin,6,4622
+44712,Walsall,6,4622
+44702,Warwickshire,6,4622
+44713,Wolverhampton,6,4622
+44706,Worcestershire,6,4622
+4620,Yorkshire and the Humber,5,4749
+44692,Barnsley,6,4620
+44684,Bradford,6,4620
+44682,Calderdale,6,4620
+44690,Doncaster,6,4620
+44679,East Riding of Yorkshire,6,4620
+44691,"Kingston upon Hull, City of",6,4620
+44685,Kirklees,6,4620
+44686,Leeds,6,4620
+44681,North East Lincolnshire,6,4620
+44683,North Lincolnshire,6,4620
+44678,North Yorkshire,6,4620
+44689,Rotherham,6,4620
+44687,Sheffield,6,4620
+44688,Wakefield,6,4620
+44680,York,6,4620
+433,Northern Ireland,4,95
+434,Scotland,4,95
+4636,Wales,4,95
+103,Latin America and Caribbean,1,1
+120,Andean Latin America,2,103
+121,Bolivia (Plurinational State of),3,120
+122,Ecuador,3,120
+123,Peru,3,120
+104,Caribbean,2,103
+105,Antigua and Barbuda,3,104
+106,Bahamas,3,104
+107,Barbados,3,104
+108,Belize,3,104
+305,Bermuda,3,104
+109,Cuba,3,104
+110,Dominica,3,104
+111,Dominican Republic,3,104
+112,Grenada,3,104
+113,Guyana,3,104
+114,Haiti,3,104
+115,Jamaica,3,104
+385,Puerto Rico,3,104
+393,Saint Kitts and Nevis,3,104
+116,Saint Lucia,3,104
+117,Saint Vincent and the Grenadines,3,104
+118,Suriname,3,104
+119,Trinidad and Tobago,3,104
+422,United States Virgin Islands,3,104
+124,Central Latin America,2,103
+125,Colombia,3,124
+126,Costa Rica,3,124
+127,El Salvador,3,124
+128,Guatemala,3,124
+129,Honduras,3,124
+130,Mexico,3,124
+4643,Aguascalientes,4,130
+4644,Baja California,4,130
+4645,Baja California Sur,4,130
+4646,Campeche,4,130
+4649,Chiapas,4,130
+4650,Chihuahua,4,130
+4647,Coahuila,4,130
+4648,Colima,4,130
+4652,Durango,4,130
+4653,Guanajuato,4,130
+4654,Guerrero,4,130
+4655,Hidalgo,4,130
+4656,Jalisco,4,130
+4657,México,4,130
+4651,Mexico City,4,130
+4658,Michoacán de Ocampo,4,130
+4659,Morelos,4,130
+4660,Nayarit,4,130
+4661,Nuevo León,4,130
+4662,Oaxaca,4,130
+4663,Puebla,4,130
+4664,Querétaro,4,130
+4665,Quintana Roo,4,130
+4666,San Luis Potosí,4,130
+4667,Sinaloa,4,130
+4668,Sonora,4,130
+4669,Tabasco,4,130
+4670,Tamaulipas,4,130
+4671,Tlaxcala,4,130
+4672,Veracruz de Ignacio de la Llave,4,130
+4673,Yucatán,4,130
+4674,Zacatecas,4,130
+131,Nicaragua,3,124
+132,Panama,3,124
+133,Venezuela (Bolivarian Republic of),3,124
+134,Tropical Latin America,2,103
+135,Brazil,3,134
+95078,Brazil North,4,135
+4750,Acre,5,95078
+4753,Amapá,5,95078
+4752,Amazonas,5,95078
+4763,Pará,5,95078
+4770,Rondônia,5,95078
+4771,Roraima,5,95078
+4776,Tocantins,5,95078
+95079,Brazil Northeast,4,135
+4751,Alagoas,5,95079
+4754,Bahia,5,95079
+4755,Ceará,5,95079
+4759,Maranhão,5,95079
+4764,Paraíba,5,95079
+4766,Pernambuco,5,95079
+4767,Piaui,5,95079
+4769,Rio Grande do Norte,5,95079
+4774,Sergipe,5,95079
+95080,Brazil Central-West,4,135
+4756,Distrito Federal,5,95080
+4758,Goiás,5,95080
+4762,Mato Grosso,5,95080
+4761,Mato Grosso do Sul,5,95080
+95081,Brazil South,4,135
+4765,Paraná,5,95081
+4772,Rio Grande do Sul,5,95081
+4773,Santa Catarina,5,95081
+95082,Brazil Southeast,4,135
+4757,Espírito Santo,5,95082
+4760,Minas Gerais,5,95082
+4768,Rio de Janeiro,5,95082
+4775,São Paulo,5,95082
+136,Paraguay,3,134
+137,North Africa and Middle East,1,1
+138,North Africa and Middle East,2,137
+160,Afghanistan,3,138
+139,Algeria,3,138
+140,Bahrain,3,138
+141,Egypt,3,138
+142,Iran (Islamic Republic of),3,138
+44864,Alborz,4,142
+44865,Ardebil,4,142
+44868,Bushehr,4,142
+44869,Chahar Mahaal and Bakhtiari,4,142
+44866,East Azarbayejan,4,142
+44870,Fars,4,142
+44871,Gilan,4,142
+44872,Golestan,4,142
+44873,Hamadan,4,142
+44874,Hormozgan,4,142
+44875,Ilam,4,142
+44876,Isfahan,4,142
+44877,Kerman,4,142
+44878,Kermanshah,4,142
+44880,Khorasan-e-Razavi,4,142
+44882,Khuzestan,4,142
+44883,Kohgiluyeh and Boyer-Ahmad,4,142
+44884,Kurdistan,4,142
+44885,Lorestan,4,142
+44886,Markazi,4,142
+44887,Mazandaran,4,142
+44879,North Khorasan,4,142
+44888,Qazvin,4,142
+44889,Qom,4,142
+44890,Semnan,4,142
+44891,Sistan and Baluchistan,4,142
+44881,South Khorasan,4,142
+44892,Tehran,4,142
+44867,West Azarbayejan,4,142
+44893,Yazd,4,142
+44894,Zanjan,4,142
+143,Iraq,3,138
+144,Jordan,3,138
+145,Kuwait,3,138
+146,Lebanon,3,138
+147,Libya,3,138
+148,Morocco,3,138
+150,Oman,3,138
+149,Palestine,3,138
+151,Qatar,3,138
+152,Saudi Arabia,3,138
+522,Sudan,3,138
+153,Syrian Arab Republic,3,138
+154,Tunisia,3,138
+155,Türkiye,3,138
+156,United Arab Emirates,3,138
+157,Yemen,3,138
+158,South Asia,1,1
+159,South Asia,2,158
+161,Bangladesh,3,159
+162,Bhutan,3,159
+163,India,3,159
+164,Nepal,3,159
+165,Pakistan,3,159
+53615,Azad Jammu & Kashmir,4,165
+53616,Balochistan,4,165
+53617,Gilgit-Baltistan,4,165
+53618,Islamabad Capital Territory,4,165
+53619,Khyber Pakhtunkhwa,4,165
+53620,Punjab,4,165
+53621,Sindh,4,165
+4,"Southeast Asia, East Asia, and Oceania",1,1
+5,East Asia,2,4
+6,China,3,5
+7,Democratic People's Republic of Korea,3,5
+8,Taiwan (Province of China),3,5
+21,Oceania,2,4
+298,American Samoa,3,21
+320,Cook Islands,3,21
+22,Fiji,3,21
+351,Guam,3,21
+23,Kiribati,3,21
+24,Marshall Islands,3,21
+25,Micronesia (Federated States of),3,21
+369,Nauru,3,21
+374,Niue,3,21
+376,Northern Mariana Islands,3,21
+380,Palau,3,21
+26,Papua New Guinea,3,21
+27,Samoa,3,21
+28,Solomon Islands,3,21
+413,Tokelau,3,21
+29,Tonga,3,21
+416,Tuvalu,3,21
+30,Vanuatu,3,21
+9,Southeast Asia,2,4
+10,Cambodia,3,9
+11,Indonesia,3,9
+4709,Aceh,4,11
+4726,Bali,4,11
+4717,Bangka-Belitung Islands,4,11
+4725,Banten,4,11
+4715,Bengkulu,4,11
+4737,Gorontalo,4,11
+4720,Jakarta,4,11
+4713,Jambi,4,11
+4721,West Java,4,11
+4722,Central Java,4,11
+4724,East Java,4,11
+4729,West Kalimantan,4,11
+4731,South Kalimantan,4,11
+4730,Central Kalimantan,4,11
+4732,East Kalimantan,4,11
+4719,North Kalimantan,4,11
+4718,Riau Islands,4,11
+4716,Lampung,4,11
+4739,Maluku,4,11
+4740,North Maluku,4,11
+4727,West Nusa Tenggara,4,11
+4728,East Nusa Tenggara,4,11
+4742,Papua,4,11
+4741,West Papua,4,11
+4712,Riau,4,11
+4738,West Sulawesi,4,11
+4735,South Sulawesi,4,11
+4734,Central Sulawesi,4,11
+4736,Southeast Sulawesi,4,11
+4733,North Sulawesi,4,11
+4711,West Sumatra,4,11
+4714,South Sumatra,4,11
+4710,North Sumatra,4,11
+4723,Yogyakarta,4,11
+12,Lao People's Democratic Republic,3,9
+13,Malaysia,3,9
+14,Maldives,3,9
+183,Mauritius,3,9
+15,Myanmar,3,9
+16,Philippines,3,9
+53536,Abra,4,16
+53604,Agusan Del Norte,4,16
+53605,Agusan Del Sur,4,16
+53572,Aklan,4,16
+53568,Albay,4,16
+53573,Antique,4,16
+53537,Apayao,4,16
+53554,Aurora,4,16
+53610,Basilan,4,16
+53548,Bataan,4,16
+53547,Batanes,4,16
+53558,Batangas,4,16
+53535,Benguet,4,16
+53586,Biliran,4,16
+53579,Bohol,4,16
+53591,Bukidnon,4,16
+53552,Bulacan,4,16
+53544,Cagayan,4,16
+53566,Camarines Norte,4,16
+53570,Camarines Sur,4,16
+53594,Camiguin,4,16
+53571,Capiz,4,16
+53565,Catanduanes,4,16
+53556,Cavite,4,16
+53578,Cebu,4,16
+53602,Cotabato (North Cotabato),4,16
+53596,Davao de Oro,4,16
+53599,Davao Del Norte,4,16
+53597,Davao Del Sur,4,16
+53598,Davao Occidental,4,16
+53595,Davao Oriental,4,16
+53608,Dinagat Islands,4,16
+53582,Eastern Samar,4,16
+53576,Guimaras,4,16
+53534,Ifugao,4,16
+53540,Ilocos Norte,4,16
+53541,Ilocos Sur,4,16
+53575,Iloilo,4,16
+53545,Isabela,4,16
+53538,Kalinga,4,16
+53539,La Union,4,16
+53557,Laguna,4,16
+53592,Lanao Del Norte,4,16
+53613,Lanao Del Sur,4,16
+53585,Leyte,4,16
+53612,Maguindanao,4,16
+53564,Marinduque,4,16
+53569,Masbate,4,16
+53590,Misamis Occidental,4,16
+53593,Misamis Oriental,4,16
+53533,Mountain Province,4,16
+53614,National Capital Region,4,16
+53574,Negros Occidental,4,16
+53577,Negros Oriental,4,16
+53583,Northern Samar,4,16
+53553,Nueva Ecija,4,16
+53543,Nueva Vizcaya,4,16
+53560,Occidental Mindoro,4,16
+53561,Oriental Mindoro,4,16
+53563,Palawan,4,16
+53551,Pampanga,4,16
+53542,Pangasinan,4,16
+53559,Quezon,4,16
+53546,Quirino,4,16
+53555,Rizal,4,16
+53562,Romblon,4,16
+53584,Samar (Western Samar),4,16
+53603,Sarangani,4,16
+53580,Siquijor,4,16
+53567,Sorsogon,4,16
+53600,South Cotabato,4,16
+53581,Southern Leyte,4,16
+53601,Sultan Kudarat,4,16
+53611,Sulu,4,16
+53607,Surigao Del Norte,4,16
+53606,Surigao Del Sur,4,16
+53550,Tarlac,4,16
+53609,Tawi-Tawi,4,16
+53549,Zambales,4,16
+53588,Zamboanga Del Norte,4,16
+53589,Zamboanga Del Sur,4,16
+53587,Zamboanga Sibugay,4,16
+186,Seychelles,3,9
+17,Sri Lanka,3,9
+18,Thailand,3,9
+19,Timor-Leste,3,9
+20,Viet Nam,3,9
+166,Sub-Saharan Africa,1,1
+167,Central Sub-Saharan Africa,2,166
+168,Angola,3,167
+169,Central African Republic,3,167
+170,Congo,3,167
+171,Democratic Republic of the Congo,3,167
+172,Equatorial Guinea,3,167
+173,Gabon,3,167
+174,Eastern Sub-Saharan Africa,2,166
+175,Burundi,3,174
+176,Comoros,3,174
+177,Djibouti,3,174
+178,Eritrea,3,174
+179,Ethiopia,3,174
+44861,Addis Ababa,4,179
+44853,Afar,4,179
+44854,Amhara,4,179
+44857,Benishangul-Gumuz,4,179
+44862,Dire Dawa,4,179
+44860,Gambella,4,179
+44859,Harari,4,179
+44855,Oromia,4,179
+44856,Somali,4,179
+44858,"Southern Nations, Nationalities, and Peoples",4,179
+44852,Tigray,4,179
+180,Kenya,3,174
+35617,Baringo,4,180
+35618,Bomet,4,180
+35619,Bungoma,4,180
+35620,Busia,4,180
+35621,Elgeyo-Marakwet,4,180
+35622,Embu,4,180
+35623,Garissa,4,180
+35624,Homa Bay,4,180
+35625,Isiolo,4,180
+35626,Kajiado,4,180
+35627,Kakamega,4,180
+35628,Kericho,4,180
+35629,Kiambu,4,180
+35630,Kilifi,4,180
+35631,Kirinyaga,4,180
+35632,Kisii,4,180
+35633,Kisumu,4,180
+35634,Kitui,4,180
+35635,Kwale,4,180
+35636,Laikipia,4,180
+35637,Lamu,4,180
+35638,Machakos,4,180
+35639,Makueni,4,180
+35640,Mandera,4,180
+35641,Marsabit,4,180
+35642,Meru,4,180
+35643,Migori,4,180
+35644,Mombasa,4,180
+35645,Murang'a,4,180
+35646,Nairobi,4,180
+35647,Nakuru,4,180
+35648,Nandi,4,180
+35649,Narok,4,180
+35650,Nyamira,4,180
+35651,Nyandarua,4,180
+35652,Nyeri,4,180
+35653,Samburu,4,180
+35654,Siaya,4,180
+35655,Taita Taveta,4,180
+35656,Tana River,4,180
+35657,Tharaka Nithi,4,180
+35658,Trans Nzoia,4,180
+35659,Turkana,4,180
+35660,Uasin Gishu,4,180
+35661,Vihiga,4,180
+35662,Wajir,4,180
+35663,West Pokot,4,180
+181,Madagascar,3,174
+182,Malawi,3,174
+184,Mozambique,3,174
+185,Rwanda,3,174
+187,Somalia,3,174
+435,South Sudan,3,174
+190,Uganda,3,174
+189,United Republic of Tanzania,3,174
+191,Zambia,3,174
+192,Southern Sub-Saharan Africa,2,166
+193,Botswana,3,192
+197,Eswatini,3,192
+194,Lesotho,3,192
+195,Namibia,3,192
+196,South Africa,3,192
+482,Eastern Cape,4,196
+483,Free State,4,196
+484,Gauteng,4,196
+485,KwaZulu-Natal,4,196
+486,Limpopo,4,196
+487,Mpumalanga,4,196
+488,North-West,4,196
+489,Northern Cape,4,196
+490,Western Cape,4,196
+198,Zimbabwe,3,192
+199,Western Sub-Saharan Africa,2,166
+200,Benin,3,199
+201,Burkina Faso,3,199
+203,Cabo Verde,3,199
+202,Cameroon,3,199
+204,Chad,3,199
+205,Côte d'Ivoire,3,199
+206,Gambia,3,199
+207,Ghana,3,199
+208,Guinea,3,199
+209,Guinea-Bissau,3,199
+210,Liberia,3,199
+211,Mali,3,199
+212,Mauritania,3,199
+213,Niger,3,199
+214,Nigeria,3,199
+215,Sao Tome and Principe,3,199
+216,Senegal,3,199
+217,Sierra Leone,3,199
+218,Togo,3,199

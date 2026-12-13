@@ -1,0 +1,9 @@
+metric,value
+pre_rmspe,1.94668438598244
+post_mean_gap,2.53486089375479
+cum_gap,27.8834698313027
+p_raw,0.857142857142857
+p_rmspe_ratio,0.904761904761905
+post_mean_gap_nbexcl,10.6539491411316
+cum_gap_nbexcl,117.193440552447
+jjj_share_national_decline_pct,15.144033904314

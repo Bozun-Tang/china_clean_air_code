@@ -1,0 +1,9 @@
+metric,value
+n_countries_pop_50m_or_more,30
+P(China ranks first | countries of 50 million or more),1.0000
+MC standard error of P,0.0000
+runner-up in the group,France
+runner-up annualised change (ug/m3/yr),-0.606
+next largest annualised change in the group,-0.558
+China annualised change (ug/m3/yr),-1.976
+GBD locations without a World Bank population,Taiwan (Province of China); Cook Islands; Niue; Tokelau

@@ -1,0 +1,107 @@
+rows: 36,822 (duplicates removed: 0; raw: 36,822)
+NA values: 0 | non-finite: 0 | negative: 0
+UI present: TRUE | rows missing lower/upper: 0 | value outside [lower, upper]: 0
+unused columns: none
+measures: YLLs (Years of Life Lost)
+metrics: Number
+risks (REI): none
+causes:
+   cause_id                                 cause
+      <int>                                <char>
+1:      322          Lower respiratory infections
+2:      426   Tracheal, bronchus, and lung cancer
+3:      491               Cardiovascular diseases
+4:      493                Ischemic heart disease
+5:      494                                Stroke
+6:      498            Hypertensive heart disease
+7:      509 Chronic obstructive pulmonary disease
+8:      587                     Diabetes mellitus
+
+ages (53):
+    age_id          age
+     <int>       <char>
+ 1:      1     <5 years
+ 2:      2     0-6 days
+ 3:      3    7-27 days
+ 4:      5    1-4 years
+ 5:      6    5-9 years
+ 6:      7  10-14 years
+ 7:      8  15-19 years
+ 8:      9  20-24 years
+ 9:     10  25-29 years
+10:     11  30-34 years
+11:     12  35-39 years
+12:     13  40-44 years
+13:     14  45-49 years
+14:     15  50-54 years
+15:     16  55-59 years
+16:     17  60-64 years
+17:     18  65-69 years
+18:     19  70-74 years
+19:     20  75-79 years
+20:     21    80+ years
+21:     22     All ages
+22:     23   5-14 years
+23:     24  15-49 years
+24:     25  50-69 years
+25:     26    70+ years
+26:     28      <1 year
+27:     30  80-84 years
+28:     31  85-89 years
+29:     32  90-94 years
+30:     34    2-4 years
+31:     37    20+ years
+32:     39   0-14 years
+33:     41  50-74 years
+34:     42     <28 days
+35:    157    25+ years
+36:    158    <20 years
+37:    159  10-24 years
+38:    160    85+ years
+39:    162  10-19 years
+40:    169  10-54 years
+41:    172    0-9 years
+42:    197  15-39 years
+43:    228    55+ years
+44:    231    60+ years
+45:    232  65-74 years
+46:    234    75+ years
+47:    235    95+ years
+48:    238 12-23 months
+49:    243  75-84 years
+50:    284  20-54 years
+51:    388   1-5 months
+52:    389  6-11 months
+53:    420    <70 years
+    age_id          age
+     <int>       <char>
+
+sexes:
+   sex_id    sex
+    <int> <char>
+1:      1   Male
+2:      2 Female
+3:      3   Both
+
+years: 1990-2023 (34 distinct)
+locations (1): China
+  matched to mainland crosswalk: 0
+  not in crosswalk (expected only China, Taiwan, Hong Kong, Macao): China
+  mainland provinces missing: 北京市, 天津市, 河北省, 山西省, 内蒙古自治区, 辽宁省, 吉林省, 黑龙江省, 上海市, 江苏省, 浙江省, 安徽省, 福建省, 江西省, 山东省, 河南省, 湖北省, 湖南省, 广东省, 广西壮族自治区, 海南省, 重庆市, 四川省, 贵州省, 云南省, 西藏自治区, 陕西省, 甘肃省, 青海省, 宁夏回族自治区, 新疆维吾尔自治区, 台湾省, 香港特别行政区, 澳门特别行政区
+check Both = Male + Female (Number metric): compared 12,274 cells, mismatches 0, max |rel diff| 2.5e-15
+check All Ages (22) = sum of 2+3+388+389+238+34+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21: compared 306 cells, mismatches 0, max |rel diff| 1.4e-15
+spec: years missing: none | sexes missing: none | age labels 53 (min 50) | locations 1 (min 1)
+spec: causes missing: none | measures: none | metrics: none | risks: none
+spec: full grid of observed levels = 43,248 cells; missing: 6,426
+  missing by measure: YLLs (Years of Life Lost) (6,426)
+  missing by metric: Number (6,426)
+  missing by location: China (6,426)
+  missing by year: 1990 (189); 1991 (189); 1992 (189); 1993 (189); 1994 (189); 1995 (189); 1996 (189); 1997 (189); 1998 (189); 1999 (189); 2000 (189); 2001 (189); 2002 (189); 2003 (189); 2004 (189); 2005 (189); 2006 (189); 2007 (189); 2008 (189); 2009 (189); 2010 (189); 2011 (189); 2012 (189); 2013 (189); 2014 (189); 2015 (189); 2016 (189); 2017 (189); 2018 (189); 2019 (189); 2020 (189); 2021 (189); 2022 (189); 2023 (189)
+  missing by sex: Both (2,142); Female (2,142); Male (2,142)
+  missing by age: 0-6 days (510); 7-27 days (510); <28 days (510); 0-14 years (408); 0-9 years (408); 1-4 years (408); 1-5 months (408); 10-14 years (408); 12-23 months (408); 2-4 years (408); 5-14 years (408); 5-9 years (408); 6-11 months (408); <1 year (408); <5 years (408)
+  missing by cause: Chronic obstructive pulmonary disease (1,530); Hypertensive heart disease (1,530); Ischemic heart disease (1,530); Tracheal, bronchus, and lung cancer (1,530); Diabetes mellitus (  306)
+  missing by rei: NA (6,426)
+source files:
+   IHME-GBD_2023_DATA-1bddc4bd-1.zip :: IHME-GBD_2023_DATA-1bddc4bd-1.csv  36,822 rows  columns: population_group_id|population_group_name|measure_id|measure_name|location_id|location_name|sex_id|sex_name|age_id|age_name|cause_id|cause_name|metric_id|metric_name|year|val|upper|lower
+raw columns seen: population_group_id|population_group_name|measure_id|measure_name|location_id|location_name|sex_id|sex_name|age_id|age_name|cause_id|cause_name|metric_id|metric_name|year|val|upper|lower
+VERDICT: CHECK NEEDED (see items above)

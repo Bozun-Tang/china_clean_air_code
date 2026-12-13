@@ -1,0 +1,568 @@
+[
+ {
+  "title": "Global burden of 87 risk factors in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019.",
+  "journal": "Lancet",
+  "year": "2020",
+  "cited": 7168,
+  "doi": "10.1016/s0140-6736(20)30752-2",
+  "pmid": "33069327",
+  "authors": "GBD 2019 Risk Factors Collaborators.",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Global, regional, and national comparative risk assessment of 84 behavioural, environmental and occupational, and metabolic risks or clusters of risks for 195 countries and territories, 1990-2017: a systematic analysis for the Global Burden of Disease Study 2017.",
+  "journal": "Lancet",
+  "year": "2018",
+  "cited": 3598,
+  "doi": "10.1016/s0140-6736(18)32225-6",
+  "pmid": "30496105",
+  "authors": "GBD 2017 Risk Factor Collaborators.",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "Forecasting life expectancy, years of life lost, and all-cause and cause-specific mortality for 250 causes of death: reference and alternative scenarios for 2016-40 for 195 countries and territories.",
+  "journal": "Lancet",
+  "year": "2018",
+  "cited": 2100,
+  "doi": "10.1016/s0140-6736(18)31694-5",
+  "pmid": "30340847",
+  "authors": "Foreman KJ, Marquez N, Dolgert A, Fukutaki K, Fullman N, McG",
+  "queries": [
+   "q2_share_reallocation",
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Global, regional, and national burden of disorders affecting the nervous system, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021.",
+  "journal": "Lancet Neurol",
+  "year": "2024",
+  "cited": 1841,
+  "doi": "10.1016/s1474-4422(24)00038-3",
+  "pmid": "38493795",
+  "authors": "GBD 2021 Nervous System Disorders Collaborators.",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "Estimates of the global, regional, and national morbidity, mortality, and aetiologies of lower respiratory infections in 195 countries, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+  "journal": "Lancet Infect Dis",
+  "year": "2018",
+  "cited": 1588,
+  "doi": "10.1016/s1473-3099(18)30310-4",
+  "pmid": "30243584",
+  "authors": "GBD 2016 Lower Respiratory Infections Collaborators.",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "The impact of air pollution on deaths, disease burden, and life expectancy across the states of India: the Global Burden of Disease Study 2017.",
+  "journal": "Lancet Planet Health",
+  "year": "2019",
+  "cited": 318,
+  "doi": "10.1016/s2542-5196(18)30261-4",
+  "pmid": "30528905",
+  "authors": "India State-Level Disease Burden Initiative Air Pollution Co",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Age-sex differences in the global burden of lower respiratory infections and risk factors, 1990-2019: results from the Global Burden of Disease Study 2019.",
+  "journal": "Lancet Infect Dis",
+  "year": "2022",
+  "cited": 290,
+  "doi": "10.1016/s1473-3099(22)00510-2",
+  "pmid": "35964613",
+  "authors": "GBD 2019 LRI Collaborators.",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Health and economic impact of air pollution in the states of India: the Global Burden of Disease Study 2019.",
+  "journal": "Lancet Planet Health",
+  "year": "2021",
+  "cited": 211,
+  "doi": "10.1016/s2542-5196(20)30298-9",
+  "pmid": "33357500",
+  "authors": "India State-Level Disease Burden Initiative Air Pollution Co",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Estimates, trends, and drivers of the global burden of type 2 diabetes attributable to PM&lt;sub&gt;2·5&lt;/sub&gt; air pollution, 1990-2019: an analysis of data from the Global Burden of Disease Study 2019.",
+  "journal": "Lancet Planet Health",
+  "year": "2022",
+  "cited": 180,
+  "doi": "10.1016/s2542-5196(22)00122-x",
+  "pmid": "35809588",
+  "authors": "GBD 2019 Diabetes and Air Pollution Collaborators.",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "Global burden of lung cancer attributable to ambient fine particulate matter pollution in 204 countries and territories, 1990-2019.",
+  "journal": "Environ Res",
+  "year": "2022",
+  "cited": 112,
+  "doi": "10.1016/j.envres.2021.112023",
+  "pmid": "34520750",
+  "authors": "Yang X, Zhang T, Zhang X, Chu C, Sang S.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Global, regional, and national burden of household air pollution, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021.",
+  "journal": "Lancet",
+  "year": "2025",
+  "cited": 91,
+  "doi": "10.1016/s0140-6736(24)02840-x",
+  "pmid": "40118081",
+  "authors": "GBD 2021 HAP Collaborators.",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "Global, regional, and national burden of tracheal, bronchus, and lung cancer and its risk factors from 1990 to 2021: findings from the global burden of disease study 2021.",
+  "journal": "EClinicalMedicine",
+  "year": "2024",
+  "cited": 75,
+  "doi": "10.1016/j.eclinm.2024.102804",
+  "pmid": "39290907",
+  "authors": "Kuang Z, Wang J, Liu K, Wu J, Ge Y, Zhu G, Cao L, Ma X, Li J",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Spatiotemporal trends in stroke burden and mortality attributable to household air pollution from solid fuels in 204 countries and territories from 1990 to 2019.",
+  "journal": "Sci Total Environ",
+  "year": "2021",
+  "cited": 35,
+  "doi": "10.1016/j.scitotenv.2021.145839",
+  "pmid": "33631580",
+  "authors": "Lu H, Tan Z, Liu Z, Wang L, Wang Y, Suo C, Zhang T, Jin L, D",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "National and sub-national age-sex specific and cause-specific mortality and disability-adjusted life years (DALYs) attributable to household air pollution from solid cookfuel use (HAP) in Iran, 1990-2013.",
+  "journal": "Environ Res",
+  "year": "2017",
+  "cited": 26,
+  "doi": "10.1016/j.envres.2017.03.026",
+  "pmid": "28340488",
+  "authors": "Abtahi M, Koolivand A, Dobaradaran S, Yaghmaeian K, Mohseni-",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global magnitude and long-term trend of ischemic heart disease burden attributed to household air pollution from solid fuels in 204 countries and territories, 1990-2019.",
+  "journal": "Indoor Air",
+  "year": "2022",
+  "cited": 22,
+  "doi": "10.1111/ina.12981",
+  "pmid": "35037299",
+  "authors": "Zhao S, Wang H, Chen H, Wang S, Ma J, Zhang D, Shen L, Yang ",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Chronic obstructive pulmonary disease deaths, disability-adjusted life years, and risk factors in Hubei province of mid-China, 1990-2015: the Global Burden of Disease Study 2015.",
+  "journal": "Public Health",
+  "year": "2018",
+  "cited": 15,
+  "doi": "10.1016/j.puhe.2018.02.016",
+  "pmid": "29852340",
+  "authors": "Tang YM, Liu XN, Zhang QJ, Pan JJ, He TJ, Li Q, Yu CH, Zhang",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Disparities in global disease burden attributed to ambient particulate matter pollution and household air pollution from solid fuels.",
+  "journal": "Ecotoxicol Environ Saf",
+  "year": "2025",
+  "cited": 10,
+  "doi": "10.1016/j.ecoenv.2025.117908",
+  "pmid": "39970499",
+  "authors": "Liu Q, Li D, Xu Z, Wang Y, Liu J.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Time Trends in Stroke and Subtypes Mortality Attributable to Household Air Pollution in Chinese and Indian Adults: An Age-Period-Cohort Analysis Using the Global Burden of Disease Study 2019.",
+  "journal": "Front Aging Neurosci",
+  "year": "2022",
+  "cited": 10,
+  "doi": "10.3389/fnagi.2022.740549",
+  "pmid": "35250534",
+  "authors": "Ma Y, Yang D, Bai J, Zhao Y, Hu Q, Yu C.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "The burden of type 2 diabetes attributable to air pollution across China and its provinces, 1990-2021: an analysis for the Global Burden of Disease Study 2021.",
+  "journal": "Lancet Reg Health West Pac",
+  "year": "2024",
+  "cited": 9,
+  "doi": "10.1016/j.lanwpc.2024.101246",
+  "pmid": "39655197",
+  "authors": "Li C, Qi J, Yin P, Yu X, Sun H, Zhou M, Liang W.",
+  "queries": [
+   "q6_overstatement_artefact"
+  ]
+ },
+ {
+  "title": "Global and national burden of tracheal, bronchus, and lung cancer attributabled to household air pollution from solid fuels in populations aged 55 and above: an integrated study of frontier and joinpoint regression analysis.",
+  "journal": "BMC Public Health",
+  "year": "2025",
+  "cited": 8,
+  "doi": "10.1186/s12889-025-22466-0",
+  "pmid": "40181324",
+  "authors": "He KJ, Xu Z, Xu J, Gong G.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "[Disease burden attributable to household air pollution in 1990 and 2013 in China].",
+  "journal": "Zhonghua Yu Fang Yi Xue Za Zhi",
+  "year": "2017",
+  "cited": 7,
+  "doi": "10.3760/cma.j.issn.0253-9624.2017.01.011",
+  "pmid": "28056271",
+  "authors": "Yin P, Cai Y, Liu JM, Liu YN, Qi JL, Wang LJ, You JL, Zhou M",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Spatiotemporal trends of ischemic stroke burden attributable to PM2.5 from 1990 to 2021.",
+  "journal": "Front Public Health",
+  "year": "2025",
+  "cited": 4,
+  "doi": "10.3389/fpubh.2025.1608086",
+  "pmid": "40740382",
+  "authors": "Lu Y, Mao Y, Liu W, Lan T, Lan G.",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "Trends and regional disparities in the global burden of disease attributable to household air pollution in 204 countries and territories, 1990-2021: an analysis of the global burden of disease study.",
+  "journal": "BMJ Open",
+  "year": "2025",
+  "cited": 4,
+  "doi": "10.1136/bmjopen-2024-092162",
+  "pmid": "40533221",
+  "authors": "Ji W, Chen Y, Huang W, Zhou H, Xu S.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global burden of neonatal respiratory infections attributable to air pollution: a systematic analysis based on the global burden of disease 2021 study.",
+  "journal": "Eur J Pediatr",
+  "year": "2026",
+  "cited": 2,
+  "doi": "10.1007/s00431-026-06902-w",
+  "pmid": "41906025",
+  "authors": "Wang Y, Cai F, Jiang X.",
+  "queries": [
+   "q2_share_reallocation"
+  ]
+ },
+ {
+  "title": "Burden of Chronic Obstructive Pulmonary Disease in China: A Global Burden of Disease Study on Temporal Trends, Risk Factor Contributions, and Projected Disease Burden from 1990 to 2030.",
+  "journal": "COPD",
+  "year": "2025",
+  "cited": 2,
+  "doi": "10.1080/15412555.2025.2531016",
+  "pmid": "40658101",
+  "authors": "Liao J, Zeng L, Huang X, Huang H, Shen C, Li J, Zhan Y.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Global trends in disease burdens attributable to ambient and household air pollution: a comparative study of ten populous countries.",
+  "journal": "Front Public Health",
+  "year": "2025",
+  "cited": 2,
+  "doi": "10.3389/fpubh.2025.1629616",
+  "pmid": "40823248",
+  "authors": "Feng J, Wang Y, Meng X, Fang Y.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Effect of Particulate Matter Pollution on Global Lung Cancer Burden: A Systematic Analysis for the Global Burden of Disease Study 1990-2021.",
+  "journal": "Thorac Cancer",
+  "year": "2025",
+  "cited": 1,
+  "doi": "10.1111/1759-7714.70174",
+  "pmid": "41229199",
+  "authors": "Chen Y, Yang X, Zhang H, Zhang X, Hu Z, Zhang Z, Li Y, Liu H",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Global burden of type 2 diabetes mellitus attributable to household air pollution from solid fuels, 1990 to 2021, and projections to 2044: An epidemiological analysis in adults aged 55 years and older.",
+  "journal": "Medicine (Baltimore)",
+  "year": "2026",
+  "cited": 1,
+  "doi": "10.1097/md.0000000000049068",
+  "pmid": "42216362",
+  "authors": "Chen D, Wu Y, Wang H, Liu Z, Xu Q, Guan H, He KJ.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global burden, trends and health inequalities of stroke attributable to household air pollution, 1990-2021: a decomposition and prediction analysis.",
+  "journal": "Front Public Health",
+  "year": "2025",
+  "cited": 1,
+  "doi": "10.3389/fpubh.2025.1625842",
+  "pmid": "41018796",
+  "authors": "Xia X, Yu J, Suona D, Zhi H, Hao Y, Wang L.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global stroke burden attributable to household air pollution: Insights from GBD 2021 and projections to 2040.",
+  "journal": "PLoS One",
+  "year": "2025",
+  "cited": 1,
+  "doi": "10.1371/journal.pone.0327976",
+  "pmid": "40729364",
+  "authors": "Li M, Liao S, Wang C, Ma H, Xing X, Yuan J, Jiang J, Zeng Z.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Co-exposure to planned power outages and wildfire PM2.5 and acute healthcare utilization in California: A time-stratified case-crossover study.",
+  "journal": "PLoS Med",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1371/journal.pmed.1005270",
+  "pmid": "42945187",
+  "authors": "Wilner LB, Jones-Ngo CG, Chen C, Kwoka B, Do V, Kaufman JD, ",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "The global, regional, and national burden of disease attributable to non-optimal temperatures in children.",
+  "journal": "Transl Pediatr",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.21037/tp-2026-1-0091",
+  "pmid": "42158653",
+  "authors": "Gu X, Hu M, Liu T, Uludag K, Zhou W.",
+  "queries": [
+   "q1_proportional_paf"
+  ]
+ },
+ {
+  "title": "Divergence between historical disease burden and future prevention opportunities in COPD and lung cancer.",
+  "journal": "Glob Health Action",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1080/16549716.2026.2768016",
+  "pmid": "43077577",
+  "authors": "Xie Y, Huang P, Tan J, Cao J, Lu H, Xu Z, He D, Huang B, Hua",
+  "queries": [
+   "q2_share_reallocation"
+  ]
+ },
+ {
+  "title": "Burden trends of Alzheimer's disease and other dementias in China, 1990-2023: Sex, age, and risk-attributable patterns.",
+  "journal": "Ann Acad Med Singap",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.47102/annals-acadmedsg.2026146",
+  "pmid": "42531044",
+  "authors": "Li Y, Wang S, Xie K, Qian S, Ma M, Zhang H.",
+  "queries": [
+   "q2_share_reallocation",
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Trends in lung cancer burden, risk factors, and disease projections in China and the United States, 1990-2023.",
+  "journal": "Chin Med J Pulm Crit Care Med",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.pccm.2026.08.006",
+  "pmid": "42856995",
+  "authors": "Guo L, Li Y, Cai L, Luan H, Yuan J, Zhu C, Chen H.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Trends, inequalities, and 2030 projections of women's tracheal, bronchial, and lung cancer attributable to air pollution, radon, and tobacco exposure.",
+  "journal": "Front Glob Womens Health",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.3389/fgwh.2026.1662451",
+  "pmid": "42630277",
+  "authors": "Wang S, Zhao C, Lai H.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Impact of ambient fine particulate matter (PM&lt;sub&gt;2.5&lt;/sub&gt;) pollution on disease burden in BRICS from 1990 to 2023: evidence from the Global Burden of Disease Study 2023.",
+  "journal": "BMJ Glob Health",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1136/bmjgh-2026-023674",
+  "pmid": "42331512",
+  "authors": "Si S, Deng S, Zhang Y, Wang X, Yue G, Sun Y, Lu H, Li J, Tao",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "The burden of ischemic stroke among middle-aged and older adults in China from 1990 to 2023 and future projections.",
+  "journal": "J Stroke Cerebrovasc Dis",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.jstrokecerebrovasdis.2026.108623",
+  "pmid": "41905530",
+  "authors": "Zhang X, Wang X, Fan L, Xing G.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Spatial patterns and temporal trends of tracheal, bronchus, and lung cancer attributed to particulate matter pollution in Asia and its 34 countries and territories, 1990-2021.",
+  "journal": "Front Public Health",
+  "year": "2025",
+  "cited": 0,
+  "doi": "10.3389/fpubh.2025.1602454",
+  "pmid": "40777651",
+  "authors": "Yang M, Xuan F, Wang L, Lou Y, Yu S.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "The burden of stroke attributable to ambient particulate matter pollution in China: findings from the Global Burden of Disease Study 2021.",
+  "journal": "Int J Environ Health Res",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1080/09603123.2025.2538500",
+  "pmid": "40719239",
+  "authors": "Wang W, Wang H, Zhao R.",
+  "queries": [
+   "q3_china_ageing_attribution"
+  ]
+ },
+ {
+  "title": "Global, regional and national burden of chronic obstructive pulmonary disease and lower respiratory infection attributable to household air pollution and secondhand smoke from 1990 to 2021: an analysis of the Global Burden of Disease Study (GBD 2021).",
+  "journal": "J Thorac Dis",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.21037/jtd-2026-0284",
+  "pmid": "42583122",
+  "authors": "Yang Z, Wu Y, Fan S, Du X, Zhang X, Xu R.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global, regional, and national cataract burden attributable to household air pollution and smoking (1990-2021) and projection to 2050.",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.3389/fpubh.2026.1842269",
+  "pmid": "42459457",
+  "authors": "Tan Q, Gong X.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global, Regional, and National Burden of Cataracts Attributable to Household Air Pollution from 1990 to 2021, with Projections to 2035.",
+  "journal": "Ophthalmic Epidemiol",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1080/09286586.2026.2669145",
+  "pmid": "42108980",
+  "authors": "Zhu XW, Li DL, Lu P, Liu L, Hu DN, Lanca C, Grzybowski A, Pa",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Ischemic Stroke Burden Attributable to Household Air Pollution in WHO Regions from 1990 to 2021.",
+  "journal": "Thromb Haemost",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1055/a-2849-6275",
+  "pmid": "41974169",
+  "authors": "Feng B, Chao L.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global, regional burden of cataract attributable to Household air pollution from solid fuels, Smoking, high body mass index and high fasting plasma glucose among people aged 55 and older from 1990 to 2021, and forecasts to 2040: analysis from the Global Burden of Disease Study 2021.",
+  "journal": "Eye (Lond)",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1038/s41433-025-04200-7",
+  "pmid": "41620543",
+  "authors": "Liu S, Wang Z, Fang Z, Shen W, Gao Y, Zhang Y, Zhang R.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global trends in the burden of tracheal, bronchus, and lung cancer attributable to household air pollution.",
+  "journal": "J Thorac Dis",
+  "year": "2025",
+  "cited": 0,
+  "doi": "10.21037/jtd-2025-1309",
+  "pmid": "41376946",
+  "authors": "Lao S, Li J, Li W, Liang H, Liang W, Li F, Wang W.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ },
+ {
+  "title": "Global, regional and national ischemic heart disease burden attributable to household air pollution from solid fuels, 1990-2021，with projections to 2036: A systematic analysis for the global burden of disease study",
+  "journal": null,
+  "year": "2025",
+  "cited": 0,
+  "doi": "10.21203/rs.3.rs-7590842/v1",
+  "pmid": null,
+  "authors": "Gao W, Chen F, Chen L, Wang W, Cheng S, Zhu N, Lu Y.",
+  "queries": [
+   "q5_transition_attributed_burden"
+  ]
+ }
+]

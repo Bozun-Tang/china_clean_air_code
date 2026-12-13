@@ -1,0 +1,35 @@
+adcode,name_cn,name_en_acag,name_ne,region_group,note
+110000,北京市,Beijing,Beijing,京津冀,目标责任书PM2.5目标25%
+120000,天津市,Tianjin,Tianjin,京津冀,目标责任书PM2.5目标25%
+130000,河北省,Hebei,Hebei,京津冀,目标责任书PM2.5目标25%
+140000,山西省,Shanxi,Shanxi,京津冀及周边,目标责任书PM2.5目标20%
+150000,内蒙古自治区,Nei Mongol,Inner Mongol,京津冀及周边,目标责任书PM2.5目标10%
+210000,辽宁省,Liaoning,Liaoning,其他,仅考核PM10(10%)
+220000,吉林省,Jilin,Jilin,其他,仅考核PM10(10%)
+230000,黑龙江省,Heilongjiang,Heilongjiang,其他,仅考核PM10(5%)
+310000,上海市,Shanghai,Shanghai,长三角,目标责任书PM2.5目标20%
+320000,江苏省,Jiangsu,Jiangsu,长三角,目标责任书PM2.5目标20%；省方案为各省辖市均下降20%左右
+330000,浙江省,Zhejiang,Zhejiang,长三角,目标责任书PM2.5目标20%
+340000,安徽省,Anhui,Anhui,其他,仅考核PM10(10%)
+350000,福建省,Fujian,Fujian,其他,仅考核PM10(5%)
+360000,江西省,Jiangxi,Jiangxi,其他,仅考核PM10(5%)
+370000,山东省,Shandong,Shandong,京津冀及周边,目标责任书PM2.5目标20%
+410000,河南省,Henan,Henan,其他,仅考核PM10(15%)
+420000,湖北省,Hubei,Hubei,其他,仅考核PM10(12%)
+430000,湖南省,Hunan,Hunan,其他,仅考核PM10(10%)
+440000,广东省,Guangdong,Guangdong,珠三角,目标责任书PM2.5目标15%；省方案为珠三角区域下降15%左右
+450000,广西壮族自治区,Guangxi,Guangxi,其他,仅考核PM10(5%)
+460000,海南省,Hainan,Hainan,其他,仅考核PM10(持续改善)；Natural Earth 仅含海南本岛
+500000,重庆市,Chongqing,Chongqing,其他,目标责任书PM2.5目标15%
+510000,四川省,Sichuan,Sichuan,其他,仅考核PM10(10%)
+520000,贵州省,Guizhou,Guizhou,其他,仅考核PM10(5%)
+530000,云南省,Yunnan,Yunnan,其他,仅考核PM10(持续改善)
+540000,西藏自治区,Xizang,Xizang,其他,仅考核PM10(持续改善)
+610000,陕西省,Shaanxi,Shaanxi,其他,仅考核PM10(15%)
+620000,甘肃省,Gansu,Gansu,其他,仅考核PM10(12%)
+630000,青海省,Qinghai,Qinghai,其他,仅考核PM10(15%)
+640000,宁夏回族自治区,Ningxia Hui,Ningxia,其他,仅考核PM10(10%)
+650000,新疆维吾尔自治区,Xinjiang Uygur,Xinjiang,其他,仅考核PM10(15%)
+710000,台湾省,Taiwan,台湾省,不纳入,不在大陆面板内
+810000,香港特别行政区,Hong Kong,香港特别行政区,不纳入,不在大陆面板内
+820000,澳门特别行政区,Macao,澳门特别行政区,不纳入,不在大陆面板内

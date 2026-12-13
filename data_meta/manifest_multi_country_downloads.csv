@@ -1,0 +1,20 @@
+query_dir,file,member,bytes,rows,location,years,n_causes,n_ages,rei_id,sex_id,measure,metric,md5,zip_check
+be_attr,IHME-GBD_2023_DATA-fee629df-1.zip,IHME-GBD_2023_DATA-fee629df-1.csv,6731,154,Belgium,2013;2023,6,17,86,3,Deaths,Number,6f61cf4ab17d1960b7ff056e923ca5d8,ok
+be_deaths,IHME-GBD_2023_DATA-461b89e1-1.zip,IHME-GBD_2023_DATA-461b89e1-1.csv,1967,34,Belgium,2013;2023,1,17,,3,Deaths,Number,df8ea69f758215e19dcc79d8cdf01ee4,ok
+be_deaths,IHME-GBD_2023_DATA-8f31ba89-1.zip,IHME-GBD_2023_DATA-8f31ba89-1.csv,5290,120,Belgium,2013;2023,5,12,,3,Deaths,Number,a6aecd7a2c5e7e48082c42200ad3792b,ok
+cz_attr,IHME-GBD_2023_DATA-5a370d3b-1.zip,IHME-GBD_2023_DATA-5a370d3b-1.csv,6672,154,Czechia,2013;2023,6,17,86,3,Deaths,Number,971cd25e79854a5efa3f03b725ee82d7,ok
+cz_deaths,IHME-GBD_2023_DATA-a3feff50-1.zip,IHME-GBD_2023_DATA-a3feff50-1.csv,5265,120,Czechia,2013;2023,5,12,,3,Deaths,Number,53e405035388b259e0080e7311699eda,ok
+cz_deaths,IHME-GBD_2023_DATA-f099838f-1.zip,IHME-GBD_2023_DATA-f099838f-1.csv,1980,34,Czechia,2013;2023,1,17,,3,Deaths,Number,544d7d4a551c69bd80c6206b5fa90a1a,ok
+fr_attr,IHME-GBD_2023_DATA-23155caa-1.zip,IHME-GBD_2023_DATA-23155caa-1.csv,6689,154,France,2013;2023,6,17,86,3,Deaths,Number,6eadcec6eeea4c438bd182a05180e24b,ok
+fr_deaths,IHME-GBD_2023_DATA-ac1ca628-1.zip,IHME-GBD_2023_DATA-ac1ca628-1.csv,5268,120,France,2013;2023,5,12,,3,Deaths,Number,b5cb02c7fa07a406289c09d50a11f711,ok
+fr_deaths,IHME-GBD_2023_DATA-b6a91d85-1.zip,IHME-GBD_2023_DATA-b6a91d85-1.csv,1969,34,France,2013;2023,1,17,,3,Deaths,Number,f9cf8d0f20a841be72e87673d2b814f9,ok
+lu_attr,IHME-GBD_2023_DATA-02d715c6-1.zip,IHME-GBD_2023_DATA-02d715c6-1.csv,6755,154,Luxembourg,2013;2023,6,17,86,3,Deaths,Number,91587d54b4e7c538a5ba46fb75575e50,ok
+lu_deaths,IHME-GBD_2023_DATA-2b025391-1.zip,IHME-GBD_2023_DATA-2b025391-1.csv,5268,120,Luxembourg,2013;2023,5,12,,3,Deaths,Number,8f29ef02fd63aca333ade96f04ed9522,ok
+lu_deaths,IHME-GBD_2023_DATA-59a1dc09-1.zip,IHME-GBD_2023_DATA-59a1dc09-1.csv,1989,34,Luxembourg,2013;2023,1,17,,3,Deaths,Number,4d7cb9fe8a1950978d032cf753ea94b4,ok
+sg_attr,IHME-GBD_2023_DATA-6feb9179-1.zip,IHME-GBD_2023_DATA-6feb9179-1.csv,6697,154,Singapore,2013;2023,6,17,86,3,Deaths,Number,b6919484605c468d5de8a23ada2d6754,ok
+sg_deaths,IHME-GBD_2023_DATA-01ee5bcc-1.zip,IHME-GBD_2023_DATA-01ee5bcc-1.csv,1975,34,Singapore,2013;2023,1,17,,3,Deaths,Number,9e30f7c809c10472773a329585faecfb,ok
+sg_deaths,IHME-GBD_2023_DATA-7e57e0d9-1.zip,IHME-GBD_2023_DATA-7e57e0d9-1.csv,5263,120,Singapore,2013;2023,5,12,,3,Deaths,Number,521c63ecf8b70fc0b5771f6e31e166db,ok
+sk_attr,IHME-GBD_2023_DATA-bdaefb36-1.zip,IHME-GBD_2023_DATA-bdaefb36-1.csv,6688,154,Slovakia,2013;2023,6,17,86,3,Deaths,Number,b5f3647238206721a425139028843a1b,ok
+sk_deaths,IHME-GBD_2023_DATA-c645125b-1.zip,IHME-GBD_2023_DATA-c645125b-1.csv,5289,120,Slovakia,2013;2023,5,12,,3,Deaths,Number,273855e6543f3edb67636bee13bbe209,ok
+sk_deaths,IHME-GBD_2023_DATA-f2bbda2b-1.zip,IHME-GBD_2023_DATA-f2bbda2b-1.csv,1984,34,Slovakia,2013;2023,1,17,,3,Deaths,Number,ac978c8bdba9dc287ef5683d0ba5ec94,ok
+data_raw/gbd2023/multi/hap,IHME-GBD_2023_DATA-8835e9fb-1.zip,IHME-GBD_2023_DATA-8835e9fb-1.csv,6583,156,China; India,2011-2023,6,All ages (22),87,3,Deaths,Number,42bfa1deda5cc730c44fb1fca8d69417,ok

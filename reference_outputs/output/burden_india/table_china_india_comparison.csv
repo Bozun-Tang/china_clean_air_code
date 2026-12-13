@@ -1,0 +1,10 @@
+year,avoided,country,scenario
+2017,149977.691913689,China (realized),hold_2013
+2020,315832.874329562,China (realized),hold_2013
+2023,422524.426430795,China (realized),hold_2013
+2017,-179013.492694436,"India (China path, counterfactual)",china_path
+2020,-290503.151072412,"India (China path, counterfactual)",china_path
+2023,-414288.662587611,"India (China path, counterfactual)",china_path
+2017,-40084.6708253851,India (hold 2013),hold_2013
+2020,610.300389293905,India (hold 2013),hold_2013
+2023,-26625.6849001573,India (hold 2013),hold_2013

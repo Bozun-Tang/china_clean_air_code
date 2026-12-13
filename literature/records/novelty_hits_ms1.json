@@ -1,0 +1,1475 @@
+[
+ {
+  "title": "Drivers of improved PM<sub>2.5</sub> air quality in China from 2013 to 2017.",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": "2019",
+  "cited": 838,
+  "doi": "10.1073/pnas.1907956116",
+  "pmid": "31740599",
+  "authors": "Zhang Q, Zheng Y, Tong D, Shao M, Wang S, Zhang Y, Xu X, Wan",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Health impact of China's Air Pollution Prevention and Control Action Plan: an analysis of national air quality monitoring and mortality data.",
+  "journal": "Lancet Planet Health",
+  "year": "2018",
+  "cited": 364,
+  "doi": "10.1016/s2542-5196(18)30141-4",
+  "pmid": "30074894",
+  "authors": "Huang J, Pan X, Guo X, Li G.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Household cooking with solid fuels contributes to ambient PM2.5 air pollution and the burden of disease.",
+  "journal": "Environ Health Perspect",
+  "year": "2014",
+  "cited": 247,
+  "doi": "10.1289/ehp.1206340",
+  "pmid": "25192243",
+  "authors": "Chafe ZA, Brauer M, Klimont Z, Van Dingenen R, Mehta S, Rao ",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Tracking PM<sub>2.5</sub> and O<sub>3</sub> Pollution and the Related Health Burden in China 2013-2020.",
+  "journal": "Environ Sci Technol",
+  "year": "2022",
+  "cited": 210,
+  "doi": "10.1021/acs.est.1c04548",
+  "pmid": "34941243",
+  "authors": "Xiao Q, Geng G, Xue T, Liu S, Cai C, He K, Zhang Q.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Stronger policy required to substantially reduce deaths from PM<sub>2.5</sub> pollution in China.",
+  "journal": "Nat Commun",
+  "year": "2020",
+  "cited": 176,
+  "doi": "10.1038/s41467-020-15319-4",
+  "pmid": "32193475",
+  "authors": "Yue H, He C, Huang Q, Yin D, Bryan BA.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Estimating adult mortality attributable to PM2.5 exposure in China with assimilated PM2.5 concentrations based on a ground monitoring network.",
+  "journal": "Sci Total Environ",
+  "year": "2016",
+  "cited": 148,
+  "doi": "10.1016/j.scitotenv.2016.05.165",
+  "pmid": "27266521",
+  "authors": "Liu J, Han Y, Tang X, Zhu J, Zhu T.",
+  "queries": [
+   "m2_who_targets_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Estimated Contributions of Emissions Controls, Meteorological Factors, Population Growth, and Changes in Baseline Mortality to Reductions in Ambient PM 2.5 and PM 2.5 -Related Mortality in China, 2013-2017.",
+  "journal": "Environ Health Perspect",
+  "year": "2019",
+  "cited": 143,
+  "doi": "10.1289/ehp4157",
+  "pmid": "31232608",
+  "authors": "Ding D, Xing J, Wang S, Liu K, Hao J.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Global burden of COPD attributable to ambient PM2.5 in 204 countries and territories, 1990 to 2019: A systematic analysis for the Global Burden of Disease Study 2019.",
+  "journal": "Sci Total Environ",
+  "year": "2021",
+  "cited": 113,
+  "doi": "10.1016/j.scitotenv.2021.148819",
+  "pmid": "34265615",
+  "authors": "Yang X, Zhang T, Zhang Y, Chen H, Sang S.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Global burden of lung cancer attributable to ambient fine particulate matter pollution in 204 countries and territories, 1990-2019.",
+  "journal": "Environ Res",
+  "year": "2022",
+  "cited": 112,
+  "doi": "10.1016/j.envres.2021.112023",
+  "pmid": "34520750",
+  "authors": "Yang X, Zhang T, Zhang X, Chu C, Sang S.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Estimating premature mortality attributable to PM<sub>2.5</sub> exposure and benefit of air pollution control policies in China for 2020.",
+  "journal": "Sci Total Environ",
+  "year": "2018",
+  "cited": 101,
+  "doi": "10.1016/j.scitotenv.2017.08.254",
+  "pmid": "28866396",
+  "authors": "Maji KJ, Dikshit AK, Arora M, Deshpande A.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Potential gains in life expectancy by attaining daily ambient fine particulate matter pollution standards in mainland China: A modeling study based on nationwide data.",
+  "journal": "PLoS Med",
+  "year": "2020",
+  "cited": 90,
+  "doi": "10.1371/journal.pmed.1003027",
+  "pmid": "31951613",
+  "authors": "Qi J, Ruan Z, Qian ZM, Yin P, Yang Y, Acharya BK, Wang L, Li",
+  "queries": [
+   "m2_who_targets_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Analysis of the adverse health effects of PM<sub>2.5</sub> from 2001 to 2017 in China and the role of urbanization in aggravating the health burden.",
+  "journal": "Sci Total Environ",
+  "year": "2019",
+  "cited": 88,
+  "doi": "10.1016/j.scitotenv.2018.10.140",
+  "pmid": "30380476",
+  "authors": "Lu X, Lin C, Li W, Chen Y, Huang Y, Fung JCH, Lau AKH.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "A county-level estimate of PM<sub>2.5</sub> related chronic mortality risk in China based on multi-model exposure data.",
+  "journal": "Environ Int",
+  "year": "2018",
+  "cited": 84,
+  "doi": "10.1016/j.envint.2017.10.015",
+  "pmid": "29097050",
+  "authors": "Wang Q, Wang J, He MZ, Kinney PL, Li T.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Coordinated control of PM<sub>2.5</sub> and O<sub>3</sub> is urgently needed in China after implementation of the \"Air pollution prevention and control action plan\".",
+  "journal": "Chemosphere",
+  "year": "2021",
+  "cited": 83,
+  "doi": "10.1016/j.chemosphere.2020.129441",
+  "pmid": "33388503",
+  "authors": "Zhao H, Chen K, Liu Z, Zhang Y, Shao T, Zhang H.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Global, regional, and national burden of tracheal, bronchus, and lung cancer and its risk factors from 1990 to 2021: findings from the global burden of disease study 2021.",
+  "journal": "EClinicalMedicine",
+  "year": "2024",
+  "cited": 75,
+  "doi": "10.1016/j.eclinm.2024.102804",
+  "pmid": "39290907",
+  "authors": "Kuang Z, Wang J, Liu K, Wu J, Ge Y, Zhu G, Cao L, Ma X, Li J",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends and Challenges Regarding the Source-Specific Health Risk of PM<sub>2.5</sub>-Bound Metals in a Chinese Megacity from 2014 to 2020.",
+  "journal": "Environ Sci Technol",
+  "year": "2022",
+  "cited": 61,
+  "doi": "10.1021/acs.est.1c06948",
+  "pmid": "35050611",
+  "authors": "Yan RH, Peng X, Lin W, He LY, Wei FH, Tang MX, Huang XF.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Role of climate goals and clean-air policies on reducing future air pollution deaths in China: a modelling study.",
+  "journal": "Lancet Planet Health",
+  "year": "2022",
+  "cited": 59,
+  "doi": "10.1016/s2542-5196(21)00326-0",
+  "pmid": "35150635",
+  "authors": "Liu Y, Tong D, Cheng J, Davis SJ, Yu S, Yarlagadda B, Clarke",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Meteorological influences on PM<sub>2.5</sub> and O<sub>3</sub> trends and associated health burden since China's clean air actions.",
+  "journal": "Sci Total Environ",
+  "year": "2020",
+  "cited": 57,
+  "doi": "10.1016/j.scitotenv.2020.140837",
+  "pmid": "32693282",
+  "authors": "Chen L, Zhu J, Liao H, Yang Y, Yue X.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Effects of China's current Air Pollution Prevention and Control Action Plan on air pollution patterns, health risks and mortalities in Beijing 2014-2018.",
+  "journal": "Chemosphere",
+  "year": "2020",
+  "cited": 55,
+  "doi": "10.1016/j.chemosphere.2020.127572",
+  "pmid": "32758771",
+  "authors": "Maji KJ, Li VO, Lam JC.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Global, regional, and national burden of lung cancer and its attributable risk factors, 1990 to 2017.",
+  "journal": "Cancer",
+  "year": "2020",
+  "cited": 48,
+  "doi": "10.1002/cncr.33078",
+  "pmid": "32648980",
+  "authors": "Wang N, Mengersen K, Tong S, Kimlin M, Zhou M, Hu W.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Association of Ambient Particulate Matter Pollution of Different Sizes With In-Hospital Case Fatality Among Stroke Patients in China.",
+  "journal": "Neurology",
+  "year": "2022",
+  "cited": 46,
+  "doi": "10.1212/wnl.0000000000200546",
+  "pmid": "35613931",
+  "authors": "Cai M, Zhang S, Lin X, Qian Z, McMillin SE, Yang Y, Zhang Z,",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Transition in air pollution, disease burden and health cost in China: A comparative study of long-term and short-term exposure.",
+  "journal": "Environ Pollut",
+  "year": "2021",
+  "cited": 40,
+  "doi": "10.1016/j.envpol.2021.116770",
+  "pmid": "33640815",
+  "authors": "Liu J, Yin H, Tang X, Zhu T, Zhang Q, Liu Z, Tang X, Yi H.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Policy-driven changes in the health risk of PM<sub>2.5</sub> and O<sub>3</sub> exposure in China during 2013-2018.",
+  "journal": "Sci Total Environ",
+  "year": "2021",
+  "cited": 38,
+  "doi": "10.1016/j.scitotenv.2020.143775",
+  "pmid": "33288256",
+  "authors": "Wang F, Qiu X, Cao J, Peng L, Zhang N, Yan Y, Li R.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The Stroke Burden in China and Its Long-Term Trends: Insights from the Global Burden of Disease (GBD) Study 1990-2021.",
+  "journal": "Nutr Metab Cardiovasc Dis",
+  "year": "2025",
+  "cited": 37,
+  "doi": "10.1016/j.numecd.2025.103848",
+  "pmid": "39948019",
+  "authors": "Ji C, Ge X, Zhang J, Tong H.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Long-term ambient ozone exposure and incident cardiovascular diseases: National cohort evidence in China.",
+  "journal": "J Hazard Mater",
+  "year": "2024",
+  "cited": 36,
+  "doi": "10.1016/j.jhazmat.2024.134158",
+  "pmid": "38636234",
+  "authors": "Zhu L, Fang J, Yao Y, Yang Z, Wu J, Ma Z, Liu R, Zhan Y, Din",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Disease burden and attributable risk factors of neonatal disorders and their specific causes in China from 1990 to 2019 and its prediction to 2024.",
+  "journal": "BMC Public Health",
+  "year": "2023",
+  "cited": 33,
+  "doi": "10.1186/s12889-023-15050-x",
+  "pmid": "36650483",
+  "authors": "Wu Y, Xia F, Chen M, Zhang S, Yang Z, Gong Z, Zhou X, Chen L",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The Lancet Countdown on PM<sub>2·5</sub> pollution-related health impacts of China's projected carbon dioxide mitigation in the electric power generation sector under the Paris Agreement: a modelling study.",
+  "journal": "Lancet Planet Health",
+  "year": "2018",
+  "cited": 33,
+  "doi": "10.1016/s2542-5196(18)30050-0",
+  "pmid": "29615216",
+  "authors": "Cai W, Hui J, Wang C, Zheng Y, Zhang X, Zhang Q, Gong P.",
+  "queries": [
+   "m5_countdown_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Hospital admissions attributable to reduced air pollution due to clean-air policies in China.",
+  "journal": "Nat Med",
+  "year": "2025",
+  "cited": 32,
+  "doi": "10.1038/s41591-025-03515-y",
+  "pmid": "40087514",
+  "authors": "Liu H, Lei J, Liu Y, Zhu T, Chan K, Chen X, Wei J, Deng F, L",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The association between long-term fine particulate air pollution and life expectancy in China, 2013 to 2017.",
+  "journal": "Sci Total Environ",
+  "year": "2020",
+  "cited": 28,
+  "doi": "10.1016/j.scitotenv.2020.136507",
+  "pmid": "32050378",
+  "authors": "Wu Y, Wang W, Liu C, Chen R, Kan H.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Health benefit assessment of PM&lt;sub&gt;2.5&lt;/sub&gt; reduction in Pearl River Delta region of China using a model-monitor data fusion approach.",
+  "journal": "J Environ Manage",
+  "year": "2019",
+  "cited": 26,
+  "doi": "10.1016/j.jenvman.2018.12.060",
+  "pmid": "30594114",
+  "authors": "Li J, Zhu Y, Kelly JT, Jang CJ, Wang S, Hanna A, Xing J, Lin",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Disease Burden and Prediction Analysis of Tracheal, Bronchus, and Lung Cancer Attributable to Residential Radon, Solid Fuels, and Particulate Matter Pollution Under Different Sociodemographic Transitions From 1990 to 2030.",
+  "journal": "Chest",
+  "year": "2024",
+  "cited": 25,
+  "doi": "10.1016/j.chest.2023.09.028",
+  "pmid": "37806491",
+  "authors": "Liu Y, Wen H, Bai J, Sun J, Chen J, Yu C.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden and attributable risk factors of ischemic stroke in China from 1990 to 2019: an analysis from the Global Burden of Disease Study 2019.",
+  "journal": "Front Neurol",
+  "year": "2023",
+  "cited": 25,
+  "doi": "10.3389/fneur.2023.1216777",
+  "pmid": "37564738",
+  "authors": "Ye Y, Zhu YT, Zhang JC, Zhang HL, Fan RW, Jin YX, Hu HQ, Xin",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Health benefits from the rapid reduction in ambient exposure to air pollutants after China's clean air actions: progress in efficacy and geographic equality.",
+  "journal": "Natl Sci Rev",
+  "year": "2024",
+  "cited": 24,
+  "doi": "10.1093/nsr/nwad263",
+  "pmid": "38213522",
+  "authors": "Xue T, Wang R, Wang M, Wang Y, Tong D, Meng X, Huang C, Ai S",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Stroke burden and attributable risk factors in China, 1990-2019.",
+  "journal": "Front Neurol",
+  "year": "2023",
+  "cited": 22,
+  "doi": "10.3389/fneur.2023.1193056",
+  "pmid": "37292127",
+  "authors": "Tian W, Zhu G, Xiao W, Gao B, Lu W, Wang Y.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Stroke Mortality Attributable to Ambient Particulate Matter Pollution from 1990 to 2015 in China: An Age-Period-Cohort and Spatial Autocorrelation Analysis.",
+  "journal": "Int J Environ Res Public Health",
+  "year": "2017",
+  "cited": 20,
+  "doi": "10.3390/ijerph14070772",
+  "pmid": "28703768",
+  "authors": "Luo L, Jiang J, Zhang G, Wang L, Wang Z, Yang J, Yu C.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The disease burden attributable to 18 occupational risks in China: an analysis for the global burden of disease study 2017.",
+  "journal": "Environ Health",
+  "year": "2020",
+  "cited": 19,
+  "doi": "10.1186/s12940-020-00577-y",
+  "pmid": "32075644",
+  "authors": "Li J, Yin P, Wang H, Zeng X, Zhang X, Wang L, Liu J, Liu Y, ",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Time trends in the burden of stroke and subtypes attributable to PM2.5 in China from 1990 to 2019.",
+  "journal": "Front Public Health",
+  "year": "2022",
+  "cited": 18,
+  "doi": "10.3389/fpubh.2022.1026870",
+  "pmid": "36311576",
+  "authors": "Chen H, Zhou Z, Li Z, Liang S, Zhou J, Zou G, Zhou S.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Decadal changes in PM<sub>2.5</sub>-related health impacts in China from 1990 to 2019 and implications for current and future emission controls.",
+  "journal": "Sci Total Environ",
+  "year": "2022",
+  "cited": 17,
+  "doi": "10.1016/j.scitotenv.2022.155334",
+  "pmid": "35452723",
+  "authors": "Yin S.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Quantifying ecological and health risks of ground-level O<sub>3</sub> across China during the implementation of the \"Three-year Action Plan for Cleaner Air\".",
+  "journal": "Sci Total Environ",
+  "year": "2022",
+  "cited": 17,
+  "doi": "10.1016/j.scitotenv.2022.153011",
+  "pmid": "35026272",
+  "authors": "Zhao H, Wang L, Zhang Z, Qi Q, Zhang H.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The Burden of Type 2 Diabetes in Adolescents and Young Adults in China: A Secondary Analysis from the Global Burden of Disease Study 2021.",
+  "journal": "Health Data Sci",
+  "year": "2024",
+  "cited": 17,
+  "doi": "10.34133/hds.0210",
+  "pmid": "39691606",
+  "authors": "Yang J, Deng S, Zhao H, Sun F, Zou X, Ji L, Zhan S.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Tracking long-term population exposure risks to PM<sub>2.5</sub> and ozone in urban agglomerations of China 2015-2021.",
+  "journal": "Sci Total Environ",
+  "year": "2023",
+  "cited": 16,
+  "doi": "10.1016/j.scitotenv.2022.158599",
+  "pmid": "36089013",
+  "authors": "Lyu Y, Wu Z, Wu H, Pang X, Qin K, Wang B, Ding S, Chen D, Ch",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Estimation of the PM<sub>2.5</sub> health effects in China during 2000-2011.",
+  "journal": "Environ Sci Pollut Res Int",
+  "year": "2017",
+  "cited": 16,
+  "doi": "10.1007/s11356-017-8673-6",
+  "pmid": "28283979",
+  "authors": "Wu J, Zhu J, Li W, Li W, Xu D, Liu J.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Quantifying public health benefits of environmental strategy of PM<sub>2.5</sub> air quality management in Beijing-Tianjin-Hebei region, China.",
+  "journal": "J Environ Sci (China)",
+  "year": "2017",
+  "cited": 15,
+  "doi": "10.1016/j.jes.2016.11.014",
+  "pmid": "28647254",
+  "authors": "Chen L, Shi M, Li S, Gao S, Zhang H, Sun Y, Mao J, Bai Z, Wa",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Chronic obstructive pulmonary disease deaths, disability-adjusted life years, and risk factors in Hubei province of mid-China, 1990-2015: the Global Burden of Disease Study 2015.",
+  "journal": "Public Health",
+  "year": "2018",
+  "cited": 15,
+  "doi": "10.1016/j.puhe.2018.02.016",
+  "pmid": "29852340",
+  "authors": "Tang YM, Liu XN, Zhang QJ, Pan JJ, He TJ, Li Q, Yu CH, Zhang",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Temporal trend and attributable risk factors of ischemic stroke burden in China, 1990-2021.",
+  "journal": "BMC Neurol",
+  "year": "2025",
+  "cited": 14,
+  "doi": "10.1186/s12883-025-04256-8",
+  "pmid": "40474065",
+  "authors": "Lian Z, Gao Y, Xiong J, Shen Y, Xiong X, Gu L.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Temporal Trend in Lung Cancer Burden Attributed to Ambient Fine Particulate Matter in Guangzhou, China.",
+  "journal": "Biomed Environ Sci",
+  "year": "2017",
+  "cited": 14,
+  "doi": "10.3967/bes2017.096",
+  "pmid": "29122091",
+  "authors": "Liao Y, Xu L, Lin X, Hao YT.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "A comparative study of the disease burden attributable to PM<sub>2.5</sub> in China, Japan and South Korea from 1990 to 2017.",
+  "journal": "Ecotoxicol Environ Saf",
+  "year": "2021",
+  "cited": 13,
+  "doi": "10.1016/j.ecoenv.2020.111856",
+  "pmid": "33412383",
+  "authors": "Du J, Yang J, Wang L, Wu X, Cao W, Sun S.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Machine learning assesses drivers of PM<sub>2.5</sub> air pollution trend in the Tibetan Plateau from 2015 to 2022.",
+  "journal": "Sci Total Environ",
+  "year": "2023",
+  "cited": 12,
+  "doi": "10.1016/j.scitotenv.2023.163189",
+  "pmid": "37003326",
+  "authors": "Zhang B, Zhang Y, Zhang K, Zhang Y, Ji Y, Zhu B, Liang Z, Wa",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Age-Period-Cohort Analysis of Type 2 Diabetes Mortality Attributable to Particulate Matter Pollution in China and the U.S.",
+  "journal": "J Diabetes Res",
+  "year": "2020",
+  "cited": 12,
+  "doi": "10.1155/2020/1243947",
+  "pmid": "32626775",
+  "authors": "Liu X, Zhou M, Yu C, Zhang ZJ.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Premature mortality attributable to PM<sub>2.5</sub> pollution in China during 2008-2016: Underlying causes and responses to emission reductions.",
+  "journal": "Chemosphere",
+  "year": "2021",
+  "cited": 11,
+  "doi": "10.1016/j.chemosphere.2020.127925",
+  "pmid": "32818847",
+  "authors": "Li Y, Liao Q, Zhao X, Tao Y, Bai Y, Peng L.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends and projection of burden on lung cancer and risk factors in China from 1990 to 2060.",
+  "journal": "Thorac Cancer",
+  "year": "2024",
+  "cited": 11,
+  "doi": "10.1111/1759-7714.15332",
+  "pmid": "38984468",
+  "authors": "He B, Zhao X, Pu Y, Sun R, Gao X, Liu W.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of chronic obstructive pulmonary disease and risk factors in China from 1990 to 2021: Analysis of global burden of disease 2021.",
+  "journal": "Chin Med J Pulm Crit Care Med",
+  "year": "2025",
+  "cited": 10,
+  "doi": "10.1016/j.pccm.2025.05.004",
+  "pmid": "40677422",
+  "authors": "Dong F, Su R, Ren Y, Yang T.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Recommendations of Controlling and Preventing Acute Health Risks of Fine Particulate Matter Pollution - China, 2021.",
+  "journal": "China CDC Wkly",
+  "year": "2022",
+  "cited": 9,
+  "doi": "10.46234/ccdcw2022.078",
+  "pmid": "35548322",
+  "authors": "Expert Consensus Task Force, Shi X, Duan G.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Global burden of lung cancer in women of childbearing age attributable to ambient particulate matter pollution: 1990-2021.",
+  "journal": "Cancer Med",
+  "year": "2024",
+  "cited": 9,
+  "doi": "10.1002/cam4.70241",
+  "pmid": "39315583",
+  "authors": "Song YD, Wang R, Wang JX, Tan XW, Ma J.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Effects of air pollution on global health: evidence from the global burden of disease study in the BRICS countries.",
+  "journal": "Int Arch Occup Environ Health",
+  "year": "2024",
+  "cited": 9,
+  "doi": "10.1007/s00420-024-02087-7",
+  "pmid": "38995431",
+  "authors": "Behera DK, Viswanathan PK, Mishra S.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "COPD deaths attributable to ozone in 2019 and future projections using the WHO AQG 2021 in urban China.",
+  "journal": "Eco Environ Health",
+  "year": "2022",
+  "cited": 9,
+  "doi": "10.1016/j.eehl.2022.11.002",
+  "pmid": "38077259",
+  "authors": "Yao M, Hu Y, Zhang A, Ji JS, Zhao B.",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Spatial Patterns of Satellite-Retrieved PM<sub>2.5</sub> and Long-Term Exposure Assessment of China from 1998 to 2016.",
+  "journal": "Int J Environ Res Public Health",
+  "year": "2018",
+  "cited": 8,
+  "doi": "10.3390/ijerph15122785",
+  "pmid": "30544813",
+  "authors": "Chen T, Deng S, Li M.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of non-COVID-19 lower respiratory infections in China (1990-2021): a global burden of disease study analysis.",
+  "journal": "Respir Res",
+  "year": "2025",
+  "cited": 8,
+  "doi": "10.1186/s12931-025-03197-7",
+  "pmid": "40176038",
+  "authors": "Li M, Song Z, Wan W, Zhou H.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Disease burden of COPD attributable to PM<sub>2.5</sub> in China, Japan and South Korea from 1990 to 2019: a comparative study based on Global Burden of Disease Study 2019.",
+  "journal": "BMJ Open",
+  "year": "2024",
+  "cited": 8,
+  "doi": "10.1136/bmjopen-2023-078887",
+  "pmid": "38355185",
+  "authors": "Cheng XF, Min SH, Guo RQ, Zhang JD, Zhang YL, Li B.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Anthropogenically and meteorologically modulated summertime ozone trends and their health implications since China's clean air actions.",
+  "journal": "Environ Pollut",
+  "year": "2024",
+  "cited": 7,
+  "doi": "10.1016/j.envpol.2023.123234",
+  "pmid": "38154777",
+  "authors": "Yan D, Jin Z, Zhou Y, Li M, Zhang Z, Wang T, Zhuang B, Li S,",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Improved air quality from China's clean air actions alleviates health expenditure inequality.",
+  "journal": "Environ Int",
+  "year": "2023",
+  "cited": 7,
+  "doi": "10.1016/j.envint.2023.107831",
+  "pmid": "36805809",
+  "authors": "Weng Z, Tong D, Wu S, Xie Y.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Subnational Evidence for the Attributable Burden of Respiratory Infections in China's Population under 20: Challenges from Particulate Matter Pollution.",
+  "journal": "Environ Health (Wash)",
+  "year": "2025",
+  "cited": 7,
+  "doi": "10.1021/envhealth.4c00137",
+  "pmid": "40012876",
+  "authors": "Duan J, Ding R, Li M, Qi J, Yin P, Wang L, Sun Z, Hu Y, Zhou",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Effects of China's Clean Air Act on Frailty Levels Among Middle-Aged and Older Adults: A Population-Based Quasi-Experimental Study.",
+  "journal": "J Gerontol A Biol Sci Med Sci",
+  "year": "2024",
+  "cited": 5,
+  "doi": "10.1093/gerona/glae040",
+  "pmid": "38330396",
+  "authors": "Guo Y, Yang F.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Source contributions and drivers of physiological and psychophysical cobenefits from major air pollution control actions in North China.",
+  "journal": "Environ Sci Technol",
+  "year": "2022",
+  "cited": 5,
+  "doi": "10.1021/acs.est.1c07171",
+  "pmid": "35119844",
+  "authors": "Meng W, Shen G, Shen H, Chen Y, Ma J, Liu J, Cheng H, Hu J, ",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Excess deaths and loss of life expectancy attributed to long-term NO<sub>2</sub> exposure in the Chinese elderly.",
+  "journal": "Ecotoxicol Environ Saf",
+  "year": "2024",
+  "cited": 4,
+  "doi": "10.1016/j.ecoenv.2024.116627",
+  "pmid": "38925032",
+  "authors": "Wang Y, Peng M, Hu C, Zhan Y, Yao Y, Zeng Y, Zhang Y.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Influence of Urbanization on the Spatial Distribution of Associations Between Air Pollution and Mortality in Beijing, China.",
+  "journal": "Geohealth",
+  "year": "2023",
+  "cited": 4,
+  "doi": "10.1029/2022gh000749",
+  "pmid": "36925585",
+  "authors": "Han L, Qin T, Sun Z, Ren H, Zhao N, An X, Wang Z.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of non-COVID-19 lower respiratory infections and etiologies in China and globally: An analysis for the global burden of disease study 2021.",
+  "journal": "Chin Med J Pulm Crit Care Med",
+  "year": "2025",
+  "cited": 4,
+  "doi": "10.1016/j.pccm.2025.08.006",
+  "pmid": "41114076",
+  "authors": "Zheng X, Li Y, Ruan D, Lin L, Meng R, Zhao D, Yu J, Li X, Hu",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Different change patterns and sex difference for stroke and its subtypes mortality attributable to tobacco in China from 1990 to 2021.",
+  "journal": "BMC Public Health",
+  "year": "2025",
+  "cited": 4,
+  "doi": "10.1186/s12889-025-24336-1",
+  "pmid": "41029600",
+  "authors": "Zhang J, Sun J, Xu Y, Jing H, Zhang L, Chen W.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of lung cancer attributed to particulate matter pollution in China: an epidemiological study from 1990 to 2019.",
+  "journal": "Public Health",
+  "year": "2024",
+  "cited": 4,
+  "doi": "10.1016/j.puhe.2023.12.005",
+  "pmid": "38232561",
+  "authors": "Fei G, Li H, Yang S, Wang H, Ge Y, Wang Z, Zhang X, Wei P, L",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Age-Period-Cohort Analysis of Cardiovascular Mortality Attributable to Environmental Risks in China.",
+  "journal": "Am J Prev Med",
+  "year": "2024",
+  "cited": 4,
+  "doi": "10.1016/j.amepre.2023.09.031",
+  "pmid": "37802306",
+  "authors": "Zhao W, Huang M, Bragazzi NL, Tang B, Dai H.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends in the Burden of COPD Attributable to Ambient PM<sub>2.5</sub> Exposure in China 1990-2019: An Age-Period-Cohort Analysis.",
+  "journal": "Risk Manag Healthc Policy",
+  "year": "2023",
+  "cited": 4,
+  "doi": "10.2147/rmhp.s395278",
+  "pmid": "36726754",
+  "authors": "Su X, Li H, Li F, Liang H, Wei L, Shi D, Zhang J, Wang Z.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Synergistic risks of ambient air particulate matter and ozone exposure on low birth weight: An 11-year longitudinal Chinese maternity cohort study.",
+  "journal": "Environ Int",
+  "year": "2025",
+  "cited": 4,
+  "doi": "10.1016/j.envint.2025.109640",
+  "pmid": "40592021",
+  "authors": "Sun HZ, Chen H, Tian Y, Wang Z, Zhou J, Zhang L, Fang J, Gao",
+  "queries": [
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Assessment of PM&lt;sub&gt;2.5&lt;/sub&gt; pollution features and health advantages in Northwest China.",
+  "journal": "Environ Monit Assess",
+  "year": "2024",
+  "cited": 3,
+  "doi": "10.1007/s10661-024-13319-1",
+  "pmid": "39531082",
+  "authors": "Lv Z, Ju T, Li B, Li C, Cao Y, Wang L.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends in Cardiovascular Diseases Burden in China, 1990-2023: A Global Burden of Disease Analysis.",
+  "journal": "JACC Asia",
+  "year": "2026",
+  "cited": 3,
+  "doi": "10.1016/j.jacasi.2026.05.005",
+  "pmid": "42390393",
+  "authors": "Shi Y, Xu X, Liu X, Han G, Peng K, Lu C, Zhou M, Li Y.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Changing trends in lung cancer disease burden between China and Australia from 1990 to 2019 and its predictions.",
+  "journal": "Thorac Cancer",
+  "year": "2025",
+  "cited": 3,
+  "doi": "10.1111/1759-7714.15430",
+  "pmid": "39665258",
+  "authors": "Zhao D, Mu H, Yu P, Deng C.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Short-term exposure to PM&lt;sub&gt;2.5&lt;/sub&gt; constituents and mortality risks for diabetes subtypes and related complications in eastern China.",
+  "journal": "Environ Int",
+  "year": "2025",
+  "cited": 3,
+  "doi": "10.1016/j.envint.2025.109716",
+  "pmid": "40784187",
+  "authors": "Zhang J, Fang J, Shen J, Zhang Y, Zhang Y, Zheng H.",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Urban and suburban decadal variations in air pollution of Beijing and its meteorological drivers.",
+  "journal": "Environ Int",
+  "year": "2023",
+  "cited": 2,
+  "doi": "10.1016/j.envint.2023.108301",
+  "pmid": "37939441",
+  "authors": "Yang X, Wang L, Ma P, He Y, Zhao C, Zhao W.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Subtype and gender-differentiated burden of stroke in China (1990-2021): attributable risk factors and future projections based on the Global Burden of Disease Study 2021.",
+  "journal": "Front Nutr",
+  "year": "2025",
+  "cited": 2,
+  "doi": "10.3389/fnut.2025.1687411",
+  "pmid": "41346682",
+  "authors": "Wang Q, Xu J, Zhang J, Tan J, Wang Z, Wang D, Zhou Z.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Contrasting tracheal, bronchus, and lung cancer burdens and care quality: a comparative analysis of China and global trends.",
+  "journal": "BMC Cancer",
+  "year": "2025",
+  "cited": 2,
+  "doi": "10.1186/s12885-025-14645-4",
+  "pmid": "40790178",
+  "authors": "Lin X, Liu S, Ding Y, Zhao J, He F, Zhong W.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of Chronic Obstructive Pulmonary Disease in China: A Global Burden of Disease Study on Temporal Trends, Risk Factor Contributions, and Projected Disease Burden from 1990 to 2030.",
+  "journal": "COPD",
+  "year": "2025",
+  "cited": 2,
+  "doi": "10.1080/15412555.2025.2531016",
+  "pmid": "40658101",
+  "authors": "Liao J, Zeng L, Huang X, Huang H, Shen C, Li J, Zhan Y.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Analysis and Prediction of Mortality of Stroke and Its Subtypes Attributable to Particulate Matter Pollution in China From 1990 to 2030.",
+  "journal": "Neurology",
+  "year": "2025",
+  "cited": 2,
+  "doi": "10.1212/wnl.0000000000213782",
+  "pmid": "40446199",
+  "authors": "Cheng Z, Wang J, Xiao C, Liu H, Yu C.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends in all causes and cause specific mortality attributable to ambient particulate matter pollution in China from 1990 to 2019: A secondary data analysis study.",
+  "journal": "PLoS One",
+  "year": "2023",
+  "cited": 2,
+  "doi": "10.1371/journal.pone.0291262",
+  "pmid": "37682944",
+  "authors": "Liu Y, Yan M.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Sources of PM&lt;sub&gt;2.5&lt;/sub&gt; exposure and health benefits of clean air actions in Shanghai.",
+  "journal": "Environ Int",
+  "year": "2025",
+  "cited": 1,
+  "doi": "10.1016/j.envint.2025.109259",
+  "pmid": "39799902",
+  "authors": "Gu Y, Henze DK, Liao H.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Drivers and Urban-Rural Disparities of PM&lt;sub&gt;2&lt;/sub&gt;.&lt;sub&gt;5&lt;/sub&gt;-Related Health Burden: Emerging Inequality Challenges under China's Air-Quality Management.",
+  "journal": "Environ Sci Technol",
+  "year": "2026",
+  "cited": 1,
+  "doi": "10.1021/acs.est.5c15628",
+  "pmid": "42096176",
+  "authors": "Li Y, Chen Y, He Q, Sidikjan N, Chen Y, Yun X, Li Y, Shen H,",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of Disease Analysis of COPD Attributable to Occupational PGFs in the BRICS Countries, 1990-2021.",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "cited": 1,
+  "doi": "10.2147/copd.s543554",
+  "pmid": "41868722",
+  "authors": "Zeng J, Xie J, Huang S, Cheng J, Zeng Q.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The Growing Burden of Early-Onset Lung Cancer in Young Women in China: Analysis for the Global Burden of Disease Study 2021.",
+  "journal": "Int J Womens Health",
+  "year": "2026",
+  "cited": 1,
+  "doi": "10.2147/ijwh.s567179",
+  "pmid": "41532092",
+  "authors": "Song J, Liang Q, Wei H, Ning L, He B, Zhang Z, Meng Y.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Effect of Particulate Matter Pollution on Global Lung Cancer Burden: A Systematic Analysis for the Global Burden of Disease Study 1990-2021.",
+  "journal": "Thorac Cancer",
+  "year": "2025",
+  "cited": 1,
+  "doi": "10.1111/1759-7714.70174",
+  "pmid": "41229199",
+  "authors": "Chen Y, Yang X, Zhang H, Zhang X, Hu Z, Zhang Z, Li Y, Liu H",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Changes on Stroke Burden Attributable to Ambient Fine Particulate Matter in China.",
+  "journal": "Biomed Environ Sci",
+  "year": "2024",
+  "cited": 1,
+  "doi": "10.3967/bes2024.083",
+  "pmid": "39198248",
+  "authors": "Wang JY, Wang Y, Liang XH, Huang KY, Liu FC, Chen SF, Lu XF,",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "PM&lt;sub&gt;2.5&lt;/sub&gt;, O&lt;sub&gt;3&lt;/sub&gt; and survival gains from China's clean air actions among patients with lung cancer: a 20-year registry-based cohort study in Beijing.",
+  "journal": "Thorax",
+  "year": "2026",
+  "cited": 1,
+  "doi": "10.1136/thorax-2026-225199",
+  "pmid": "42778299",
+  "authors": "Yang L, Kang N, Xue T, Wang N, Liu S, Li H, Zhang X, Cao L, ",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Divergent trends and regional disparities in PM&lt;sub&gt;2.5&lt;/sub&gt; and O&lt;sub&gt;3&lt;/sub&gt; health economic burdens in China, 2013-2023: an integrated assessment with policy implications.",
+  "journal": "Front Public Health",
+  "year": "2025",
+  "cited": 1,
+  "doi": "10.3389/fpubh.2025.1683415",
+  "pmid": "41323580",
+  "authors": "Tang Z, Sun X, Zhu S, Ren C, Qie X, Wu J.",
+  "queries": [
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Estimating the benefits of China's campaign against fine particle pollution since 2013.",
+  "journal": "PLoS One",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1371/journal.pone.0362943",
+  "pmid": "43118105",
+  "authors": "Sager L.",
+  "queries": [
+   "m1_action_plan_health",
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Temporal changes in short-term PM&lt;sub&gt;2.5&lt;/sub&gt;-cardiorespiratory mortality associations and implications for the health benefits of the clean air action in the Sichuan Basin, 2014-2022.",
+  "journal": "Int Arch Occup Environ Health",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1007/s00420-026-02237-z",
+  "pmid": "42701930",
+  "authors": "Chen J, Ou Y, Qian J, Zeng J, Li S, Wang J, Yang N, Zhang T,",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Estimating Infant and Adult Mortality Burden Attributable to Fine Particulate Matter in China from 2013 to 2023: An Environmental Justice Perspective.",
+  "journal": "Environ Sci Technol",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1021/acs.est.5c18497",
+  "pmid": "42334284",
+  "authors": "Wang R, Lu H, Kang N, Dong Y, Tong M, Wan W, Xue T.",
+  "queries": [
+   "m1_action_plan_health",
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Drivers of reduction in PM&lt;sub&gt;2.5&lt;/sub&gt; concentrations and related health risks in China from 2013 to 2023.",
+  "journal": "Environ Pollut",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.envpol.2026.128093",
+  "pmid": "41962828",
+  "authors": "Zhang F, Liu R, Wan M, Zhang Y, Jiang Y, Dong Z, Song Q, Hua",
+  "queries": [
+   "m1_action_plan_health",
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Concentration-oriented vs. health-oriented strategies: future anthropogenic sectoral emission reductions for PM&lt;sub&gt;2.5&lt;/sub&gt; and ozone control over eastern China.",
+  "journal": "Environ Pollut",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.envpol.2026.128060",
+  "pmid": "41936803",
+  "authors": "Long Z, Chen L, Li K, Zhu J, Chen X, Qiao W, Yang Z, Yang Y,",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Environmental regulation, air pollution, and cognitive function among middle-aged and older adults in China: A quasi-experimental study.",
+  "journal": "Ecotoxicol Environ Saf",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.ecoenv.2025.119626",
+  "pmid": "41512775",
+  "authors": "Zhao Q, Seow WJ.",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "The mismatch between PM&lt;sub&gt;2.5&lt;/sub&gt; exposure and related health burden during 2000-2023 in the Sichuan Basin, China.",
+  "journal": "Environ Int",
+  "year": "2025",
+  "cited": 0,
+  "doi": "10.1016/j.envint.2025.109766",
+  "pmid": "40914104",
+  "authors": "Lu H, Xie M, Liu B, Zhou J, Chen S, Jiang J, Zhuang B, Ma D,",
+  "queries": [
+   "m1_action_plan_health",
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Spatiotemporal variations of farmland crop residue burning in China from 2013 to 2022.",
+  "journal": "Sci Total Environ",
+  "year": "2024",
+  "cited": 0,
+  "doi": "10.1016/j.scitotenv.2024.176647",
+  "pmid": "39368511",
+  "authors": "Dong L, Long X, Wang Z, Xie M, Han X, Cao J, Dong Z, Yang J,",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Assessing emission-driven changes in health risk of source-specific PM<sub>2.5</sub>-bound heavy metals by adjusting meteorological covariates.",
+  "journal": "Sci Total Environ",
+  "year": "2024",
+  "cited": 0,
+  "doi": "10.1016/j.scitotenv.2024.172038",
+  "pmid": "38552967",
+  "authors": "Luo Z, Feng C, Yang J, Dai Q, Dai T, Zhang Y, Liang D, Feng ",
+  "queries": [
+   "m1_action_plan_health"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Divergence between historical disease burden and future prevention opportunities in COPD and lung cancer.",
+  "journal": "Glob Health Action",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1080/16549716.2026.2768016",
+  "pmid": "43077577",
+  "authors": "Xie Y, Huang P, Tan J, Cao J, Lu H, Xu Z, He D, Huang B, Hua",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Projections of chronic obstructive pulmonary disease incidence and its driving factors in 195 countries and territories to 2050: a modeling study.",
+  "journal": "Intern Emerg Med",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1007/s11739-026-04581-x",
+  "pmid": "43052506",
+  "authors": "Yi Y, Xiao K, Wu M, Li A, Li S, Tan C, Luo X, Wan X.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Burden of Ischemic Heart Disease Attributable to Particulate Matter Pollution in China From 1990 to 2021 Based on the Global Burden of Disease Study 2021",
+  "journal": null,
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.21203/rs.3.rs-11015950/v1",
+  "pmid": null,
+  "authors": "Wang J, Lu Y, Lin J, Yin Y, Zhang Y, He K, Zhu X, Ge W, Tung",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends in lung cancer burden, risk factors, and disease projections in China and the United States, 1990-2023.",
+  "journal": "Chin Med J Pulm Crit Care Med",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.pccm.2026.08.006",
+  "pmid": "42856995",
+  "authors": "Guo L, Li Y, Cai L, Luan H, Yuan J, Zhu C, Chen H.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Trends, inequalities, and 2030 projections of women's tracheal, bronchial, and lung cancer attributable to air pollution, radon, and tobacco exposure.",
+  "journal": "Front Glob Womens Health",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.3389/fgwh.2026.1662451",
+  "pmid": "42630277",
+  "authors": "Wang S, Zhao C, Lai H.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Thirty-year changes and future tendencies in Asian burden of tracheal, bronchus, and lung cancer: insights from the Global Burden of Disease Study.",
+  "journal": "J Thorac Dis",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.21037/jtd-2026-0740",
+  "pmid": "42583250",
+  "authors": "Xie Y, Zhang Y, Xing Y, Mi X, Dai Z, Pu Q.",
+  "queries": [
+   "m3_gbd_china_pm_burden"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Greening Chinese cities could prevent air pollution-related deaths: A 25-year analysis and scenario-based health impact assessment.",
+  "journal": "Environ Int",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.envint.2026.110595",
+  "pmid": "43033684",
+  "authors": "Shao Z, Zheng B, Liu C, Zhang M, Zhao J.",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Long-term exposure to particulate matter and survival among patients with gastric cancer: A hospital-based cohort study.",
+  "journal": "Environ Res",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.envres.2026.125689",
+  "pmid": "42764052",
+  "authors": "Zhu J, Kang N, Wang J, Song L, Li X, Tao H, Li S, Du L.",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Accounting for the Health Benefits of Air Pollution Regulations in China, 2008-2019.",
+  "journal": "Res Rep Health Eff Inst",
+  "year": "2026",
+  "cited": 0,
+  "doi": null,
+  "pmid": "42290607",
+  "authors": "Kinney PL, Yan B, Shi X, Zhou M, Wang S, Zheng H, Henneman L",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Significant benefits of pollution alerts for cleaner air and better health.",
+  "journal": "PNAS Nexus",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1093/pnasnexus/pgag054",
+  "pmid": "41834946",
+  "authors": "Dai Y, Qian J, Yang Y, Liu B, Li S, Zhang K, Xie Q, Tong C, ",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Short-term exposure to PM2.5 constituents and mortality risks for diabetes subtypes and related complications in eastern China",
+  "journal": "Environment international",
+  "year": "2025",
+  "cited": 0,
+  "doi": null,
+  "pmid": null,
+  "authors": "Zhang J, Fang J, Shen J, Zhang Y, Zhang Y, Zheng H.",
+  "queries": [
+   "m4_counterfactual_pm_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Climate-related Health and Environmental Data in Selected Asian Countries.",
+  "journal": "Acta Med Philipp",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.47895/amp.v60i18.3979",
+  "pmid": "42991667",
+  "authors": "Lu JL.",
+  "queries": [
+   "m5_countdown_china"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Health Risk of Fine Particulate Matter Across China with a Pollutant-Specific Index from 2013 to 2023.",
+  "journal": "Environ Sci Technol",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1021/acs.est.6c00144",
+  "pmid": "42674653",
+  "authors": "Li Q, Duan J, Xu H, Zhen S, Yin Z, Li Q, Tao T, Liang F.",
+  "queries": [
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ },
+ {
+  "title": "Synergistic effects of daytime, nighttime, and compound extreme temperature events and ambient air pollution on cardiovascular mortality.",
+  "journal": "Environ Pollut",
+  "year": "2026",
+  "cited": 0,
+  "doi": "10.1016/j.envpol.2026.128730",
+  "pmid": "42413855",
+  "authors": "Liang W, Han X, Tan Y, Zhu B, Jing F, Ben H, Zhao Y, Xiang H",
+  "queries": [
+   "m6_full_decade_2013_2023"
+  ],
+  "lang": null
+ }
+]

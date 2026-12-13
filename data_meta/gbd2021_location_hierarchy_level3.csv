@@ -1,0 +1,205 @@
+location_id,location_name,level,parent_id
+33,Armenia,3,32
+34,Azerbaijan,3,32
+35,Georgia,3,32
+36,Kazakhstan,3,32
+37,Kyrgyzstan,3,32
+38,Mongolia,3,32
+39,Tajikistan,3,32
+40,Turkmenistan,3,32
+41,Uzbekistan,3,32
+43,Albania,3,42
+44,Bosnia and Herzegovina,3,42
+45,Bulgaria,3,42
+46,Croatia,3,42
+47,Czechia,3,42
+48,Hungary,3,42
+50,Montenegro,3,42
+49,North Macedonia,3,42
+51,Poland,3,42
+52,Romania,3,42
+53,Serbia,3,42
+54,Slovakia,3,42
+55,Slovenia,3,42
+57,Belarus,3,56
+58,Estonia,3,56
+59,Latvia,3,56
+60,Lithuania,3,56
+61,Republic of Moldova,3,56
+62,Russian Federation,3,56
+63,Ukraine,3,56
+71,Australia,3,70
+72,New Zealand,3,70
+66,Brunei Darussalam,3,65
+67,Japan,3,65
+68,Republic of Korea,3,65
+69,Singapore,3,65
+101,Canada,3,100
+349,Greenland,3,100
+102,United States of America,3,100
+97,Argentina,3,96
+98,Chile,3,96
+99,Uruguay,3,96
+74,Andorra,3,73
+75,Austria,3,73
+76,Belgium,3,73
+77,Cyprus,3,73
+78,Denmark,3,73
+79,Finland,3,73
+80,France,3,73
+81,Germany,3,73
+82,Greece,3,73
+83,Iceland,3,73
+84,Ireland,3,73
+85,Israel,3,73
+86,Italy,3,73
+87,Luxembourg,3,73
+88,Malta,3,73
+367,Monaco,3,73
+89,Netherlands,3,73
+90,Norway,3,73
+91,Portugal,3,73
+396,San Marino,3,73
+92,Spain,3,73
+93,Sweden,3,73
+94,Switzerland,3,73
+95,United Kingdom,3,73
+121,Bolivia (Plurinational State of),3,120
+122,Ecuador,3,120
+123,Peru,3,120
+105,Antigua and Barbuda,3,104
+106,Bahamas,3,104
+107,Barbados,3,104
+108,Belize,3,104
+305,Bermuda,3,104
+109,Cuba,3,104
+110,Dominica,3,104
+111,Dominican Republic,3,104
+112,Grenada,3,104
+113,Guyana,3,104
+114,Haiti,3,104
+115,Jamaica,3,104
+385,Puerto Rico,3,104
+393,Saint Kitts and Nevis,3,104
+116,Saint Lucia,3,104
+117,Saint Vincent and the Grenadines,3,104
+118,Suriname,3,104
+119,Trinidad and Tobago,3,104
+422,United States Virgin Islands,3,104
+125,Colombia,3,124
+126,Costa Rica,3,124
+127,El Salvador,3,124
+128,Guatemala,3,124
+129,Honduras,3,124
+130,Mexico,3,124
+131,Nicaragua,3,124
+132,Panama,3,124
+133,Venezuela (Bolivarian Republic of),3,124
+135,Brazil,3,134
+136,Paraguay,3,134
+160,Afghanistan,3,138
+139,Algeria,3,138
+140,Bahrain,3,138
+141,Egypt,3,138
+142,Iran (Islamic Republic of),3,138
+143,Iraq,3,138
+144,Jordan,3,138
+145,Kuwait,3,138
+146,Lebanon,3,138
+147,Libya,3,138
+148,Morocco,3,138
+150,Oman,3,138
+149,Palestine,3,138
+151,Qatar,3,138
+152,Saudi Arabia,3,138
+522,Sudan,3,138
+153,Syrian Arab Republic,3,138
+154,Tunisia,3,138
+155,Türkiye,3,138
+156,United Arab Emirates,3,138
+157,Yemen,3,138
+161,Bangladesh,3,159
+162,Bhutan,3,159
+163,India,3,159
+164,Nepal,3,159
+165,Pakistan,3,159
+6,China,3,5
+7,Democratic People's Republic of Korea,3,5
+8,Taiwan (Province of China),3,5
+298,American Samoa,3,21
+320,Cook Islands,3,21
+22,Fiji,3,21
+351,Guam,3,21
+23,Kiribati,3,21
+24,Marshall Islands,3,21
+25,Micronesia (Federated States of),3,21
+369,Nauru,3,21
+374,Niue,3,21
+376,Northern Mariana Islands,3,21
+380,Palau,3,21
+26,Papua New Guinea,3,21
+27,Samoa,3,21
+28,Solomon Islands,3,21
+413,Tokelau,3,21
+29,Tonga,3,21
+416,Tuvalu,3,21
+30,Vanuatu,3,21
+10,Cambodia,3,9
+11,Indonesia,3,9
+12,Lao People's Democratic Republic,3,9
+13,Malaysia,3,9
+14,Maldives,3,9
+183,Mauritius,3,9
+15,Myanmar,3,9
+16,Philippines,3,9
+186,Seychelles,3,9
+17,Sri Lanka,3,9
+18,Thailand,3,9
+19,Timor-Leste,3,9
+20,Viet Nam,3,9
+168,Angola,3,167
+169,Central African Republic,3,167
+170,Congo,3,167
+171,Democratic Republic of the Congo,3,167
+172,Equatorial Guinea,3,167
+173,Gabon,3,167
+175,Burundi,3,174
+176,Comoros,3,174
+177,Djibouti,3,174
+178,Eritrea,3,174
+179,Ethiopia,3,174
+180,Kenya,3,174
+181,Madagascar,3,174
+182,Malawi,3,174
+184,Mozambique,3,174
+185,Rwanda,3,174
+187,Somalia,3,174
+435,South Sudan,3,174
+190,Uganda,3,174
+189,United Republic of Tanzania,3,174
+191,Zambia,3,174
+193,Botswana,3,192
+197,Eswatini,3,192
+194,Lesotho,3,192
+195,Namibia,3,192
+196,South Africa,3,192
+198,Zimbabwe,3,192
+200,Benin,3,199
+201,Burkina Faso,3,199
+203,Cabo Verde,3,199
+202,Cameroon,3,199
+204,Chad,3,199
+205,Côte d'Ivoire,3,199
+206,Gambia,3,199
+207,Ghana,3,199
+208,Guinea,3,199
+209,Guinea-Bissau,3,199
+210,Liberia,3,199
+211,Mali,3,199
+212,Mauritania,3,199
+213,Niger,3,199
+214,Nigeria,3,199
+215,Sao Tome and Principe,3,199
+216,Senegal,3,199
+217,Sierra Leone,3,199
+218,Togo,3,199
