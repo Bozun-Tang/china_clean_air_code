@@ -22,10 +22,7 @@ authors:
   - family-names: Chen
     given-names: Jianhai
     affiliation: Guangdong Medical University
-version: "1.0.0"
-date-released: "2026-12-13"
-repository-code: "https://github.com/Bozun-Tang/gbd2023-pm25-counterfactual-avoided-deaths-china-code-v1.0"
-license: “MIT License”
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25146009" 
+version: "1.0.3"
+date-released: "2026-12-14"
+repository-code: "https://github.com/Bozun-Tang/china_clean_air_code"
+license: "MIT"
